@@ -1,0 +1,392 @@
+wfo_id,wfo_name,wfo_role,wfo_rank,wfo_family,recorded_as_wfo,GBIF_specimens_2026,WCVP_TDWG_2026
+wfo-0000315321,"Ballota nigra L.",accepted,species,Lamiaceae,wfo-0000315321,0,PIT
+wfo-0000315395,"Ballota nigra subsp. nigra ",accepted,subspecies,Lamiaceae,wfo-0000315395,0,PIT
+wfo-0000320302,"Taeniophyllum fasciola (G.Forst.) Seem.",accepted,species,Orchidaceae,wfo-0000320302,0,PIT
+wfo-0000318809,"Syzygium jambos (L.) Alston",accepted,species,Myrtaceae,wfo-0000318809,0,PIT
+wfo-0000241832,"Meryta brachypoda Harms",accepted,species,Araliaceae,wfo-0000241832,0,PIT
+wfo-0000242383,"Metrosideros collina (J.R.Forst. & G.Forst.) A.Gray",accepted,species,Myrtaceae,wfo-0000242383,0,"PIT,PIT"
+wfo-0000245941,"Morinda citrifolia L.",accepted,species,Rubiaceae,wfo-0000245941,0,PIT
+wfo-0000251762,"Nesogenes euphrasioides (Hook. & Arn.) A.DC.",accepted,species,Orobanchaceae,wfo-0000251762,0,PIT
+wfo-0000288192,"Psydrax odorata (G.Forst.) A.C.Sm. & S.P.Darwin",accepted,species,Rubiaceae,wfo-0000288192,0,PIT
+wfo-0000280069,"Polyscias guilfoylei (W.Bull) L.H.Bailey",accepted,species,Araliaceae,wfo-0000280069,0,PIT
+wfo-0000297077,"Ricinus communis L.",accepted,species,Euphorbiaceae,wfo-0000297077,0,PIT
+wfo-0000282838,"Premna serratifolia L.",accepted,species,Lamiaceae,wfo-0000282838,0,PIT
+wfo-0000282865,"Premna tahitensis Schauer",accepted,species,Lamiaceae,wfo-0000282865,0,PIT
+wfo-0000218459,"Ixora fragrans (Hook. & Arn.) A.Gray",accepted,species,Rubiaceae,wfo-0000218459,0,PIT
+wfo-0000220534,"Kadua romanzoffiensis Cham. & Schltdl.",accepted,species,Rubiaceae,wfo-0000220534,0,PIT
+wfo-0000213034,"Bauhinia monandra Kurz",accepted,species,Fabaceae,wfo-0000213034,0,PIT
+wfo-0000189858,"Canavalia rosea (Sw.) DC.",accepted,species,Fabaceae,wfo-0000189858,0,PIT
+wfo-0000193267,"Abrus precatorius subsp. precatorius ",accepted,subspecies,Fabaceae,wfo-0000193267,0,PIT
+wfo-4000037429,"Taeniophyllum Blume",accepted,genus,Orchidaceae,wfo-4000037429,0,PIT
+wfo-4000037293,"Synedrella Gaertn.",accepted,genus,Asteraceae,wfo-4000037293,0,PIT
+wfo-4000037446,"Tagetes L.",accepted,genus,Asteraceae,wfo-4000037446,0,PIT
+wfo-4000037583,"Taraxacum F.H.Wigg.",accepted,genus,Asteraceae,wfo-4000037583,0,PIT
+wfo-4000037381,"Syzygium Gaertn.",accepted,genus,Myrtaceae,wfo-4000037381,0,PIT
+wfo-4000037401,"Tacca J.R.Forst. & G.Forst.",accepted,genus,Dioscoreaceae,wfo-4000037401,0,PIT
+wfo-4000038758,"Tradescantia Ruppius ex L. emend. M.Pell.",accepted,genus,Commelinaceae,wfo-4000038758,0,PIT
+wfo-4000038438,"Timonius Rumph. ex DC.",accepted,genus,Rubiaceae,wfo-4000038438,0,PIT
+wfo-4000039008,"Trichomanes L.",accepted,genus,Hymenophyllaceae,wfo-4000039008,0,PIT
+wfo-4000035990,"Sphaeropteris Bernh.",accepted,genus,Cyatheaceae,wfo-4000035990,0,PIT
+wfo-4000036182,"Sporobolus R.Br.",accepted,genus,Poaceae,wfo-4000036182,0,PIT
+wfo-4000037094,"Suriana Plum. ex L.",accepted,genus,Surianaceae,wfo-4000037094,0,PIT
+wfo-4000039411,"Triumfetta Plum. ex L.",accepted,genus,Malvaceae,wfo-4000039411,0,PIT
+wfo-4000038147,"Thelypteris Schmidel",accepted,genus,Thelypteridaceae,wfo-4000038147,0,PIT
+wfo-4000038285,"Thuarea Pers.",accepted,genus,Poaceae,wfo-4000038285,0,PIT
+wfo-4000038191,"Thespesia Sol. ex Corrêa",accepted,genus,Malvaceae,wfo-4000038191,0,PIT
+wfo-4000037799,"Terminalia L.",accepted,genus,Combretaceae,wfo-4000037799,0,PIT
+wfo-4000035801,"Sorghum Moench",accepted,genus,Poaceae,wfo-4000035801,0,PIT
+wfo-4000035688,"Solanum L.",accepted,genus,Solanaceae,wfo-4000035688,0,PIT
+wfo-4000035760,"Sonchus L.",accepted,genus,Asteraceae,wfo-4000035760,0,PIT
+wfo-4000006544,"Canna L.",accepted,genus,Cannaceae,wfo-4000006544,0,PIT
+wfo-4000006519,"Canavalia DC.",accepted,genus,Fabaceae,wfo-4000006519,0,PIT
+wfo-4000006606,"Capparis Tourn. ex L.",accepted,genus,Capparaceae,wfo-4000006606,0,PIT
+wfo-4000006785,"Carpobrotus N.E.Br.",accepted,genus,Aizoaceae,wfo-4000006785,0,PIT
+wfo-4000007152,"Cenchrus L.",accepted,genus,Poaceae,wfo-4000007152,0,PIT
+wfo-4000007143,"Celtis L.",accepted,genus,Cannabaceae,wfo-4000007143,0,PIT
+wfo-4000007214,"Centrosema (DC.) Benth.",accepted,genus,Fabaceae,wfo-4000007214,0,PIT
+wfo-4000006952,"Casuarina L.",accepted,genus,Casuarinaceae,wfo-4000006952,0,PIT
+wfo-4000006922,"Cassytha Osbeck",accepted,genus,Lauraceae,wfo-4000006922,0,PIT
+wfo-4000007327,"Cerastium L.",accepted,genus,Caryophyllaceae,wfo-4000007327,0,PIT
+wfo-4000007392,"Cerbera L.",accepted,genus,Apocynaceae,wfo-4000007392,0,PIT
+wfo-4000009266,"Cordia L.",accepted,genus,Cordiaceae,wfo-4000009266,0,PIT
+wfo-4000009284,"Cordyline Comm. ex R.Br.",accepted,genus,Asparagaceae,wfo-4000009284,0,PIT
+wfo-4000009041,"Commelina Plum. ex L.",accepted,genus,Commelinaceae,wfo-4000009041,0,PIT
+wfo-4000009230,"Coprosma J.R.Forst. & G.Forst.",accepted,genus,Rubiaceae,wfo-4000009230,0,PIT
+wfo-4000008874,"Coix L.",accepted,genus,Poaceae,wfo-4000008874,0,PIT
+wfo-4000008721,"Coccoloba P.Browne",accepted,genus,Polygonaceae,wfo-4000008721,0,PIT
+wfo-4000009700,"Crinum L.",accepted,genus,Amaryllidaceae,wfo-4000009700,0,PIT
+wfo-4000009957,"Ctenitis (C.Chr.) C.Chr.",accepted,genus,Dryopteridaceae,wfo-4000009957,0,PIT
+wfo-4000010274,"Cyclophyllum Hook.f.",accepted,genus,Rubiaceae,wfo-4000010274,0,PIT
+wfo-4000010089,"Curcuma L.",accepted,genus,Zingiberaceae,wfo-4000010089,0,PIT
+wfo-4000010173,"Cyanthillium Blume",accepted,genus,Asteraceae,wfo-4000010173,0,PIT
+wfo-4000010007,"Cucumis L.",accepted,genus,Cucurbitaceae,wfo-4000010007,0,PIT
+wfo-4000010411,"Cynodon Rich.",accepted,genus,Poaceae,wfo-4000010411,0,PIT
+wfo-4000010286,"Cyclospermum Lag.",accepted,genus,Apiaceae,wfo-4000010286,0,PIT
+wfo-4000010866,"Davallia Sm.",accepted,genus,Davalliaceae,wfo-4000010866,0,PIT
+wfo-4000010449,"Cyperus L.",accepted,genus,Cyperaceae,wfo-4000010449,0,PIT
+wfo-4000013187,"Eleusine Gaertn.",accepted,genus,Poaceae,wfo-4000013187,0,PIT
+wfo-4000011206,"Desmodium Desv.",accepted,genus,Fabaceae,wfo-4000011206,0,PIT
+wfo-4000011525,"Dicranopteris Bernh.",accepted,genus,Gleicheniaceae,wfo-4000011525,0,PIT
+wfo-4000011311,"Dianella Lam. ex Juss.",accepted,genus,Asphodelaceae,wfo-4000011311,0,PIT
+wfo-4000013785,"Erigeron L.",accepted,genus,Asteraceae,wfo-4000013785,0,PIT
+wfo-4000013627,"Epiphyllum Haw.",accepted,genus,Cactaceae,wfo-4000013627,0,PIT
+wfo-4000011700,"Digitaria Haller",accepted,genus,Poaceae,wfo-4000011700,0,PIT
+wfo-4000011939,"Diplazium Sw.",accepted,genus,Athyriaceae,wfo-4000011939,0,PIT
+wfo-4000011843,"Dioscorea Plum. ex L.",accepted,genus,Dioscoreaceae,wfo-4000011843,0,PIT
+wfo-4000016580,"Gynochthodes Blume",accepted,genus,Rubiaceae,wfo-4000016580,0,PIT
+wfo-4000016348,"Guilandina L.",accepted,genus,Fabaceae,wfo-4000016348,0,PIT
+wfo-4000016337,"Guettarda L.",accepted,genus,Rubiaceae,wfo-4000016337,0,PIT
+wfo-4000015486,"Geniostoma J.R.Forst. & G.Forst.",accepted,genus,Loganiaceae,wfo-4000015486,0,PIT
+wfo-4000014995,"Fragaria L.",accepted,genus,Rosaceae,wfo-4000014995,0,PIT
+wfo-4000014727,"Ficus L.",accepted,genus,Moraceae,wfo-4000014727,0,PIT
+wfo-4000014776,"Fimbristylis Vahl",accepted,genus,Cyperaceae,wfo-4000014776,0,PIT
+wfo-4000017267,"Heliotropium L.",accepted,genus,Heliotropiaceae,wfo-4000017267,0,PIT
+wfo-4000016081,"Gossypium L.",accepted,genus,Malvaceae,wfo-4000016081,0,PIT
+wfo-4000015961,"Gomphrena L.",accepted,genus,Amaranthaceae,wfo-4000015961,0,PIT
+wfo-4000017556,"Hernandia L.",accepted,genus,Hernandiaceae,wfo-4000017556,0,PIT
+wfo-4000017873,"Hibiscus L.",accepted,genus,Malvaceae,wfo-4000017873,0,PIT
+wfo-4000014224,"Euphorbia L.",accepted,genus,Euphorbiaceae,wfo-4000014224,0,PIT
+wfo-4000013970,"Erythrina L.",accepted,genus,Fabaceae,wfo-4000013970,0,PIT
+wfo-4000014151,"Eugenia P.Micheli ex L.",accepted,genus,Myrtaceae,wfo-4000014151,0,PIT
+wfo-4000033254,"Ricinus L.",accepted,genus,Euphorbiaceae,wfo-4000033254,0,PIT
+wfo-4000032323,"Pyrrosia Mirb.",accepted,genus,Polypodiaceae,wfo-4000032323,0,PIT
+wfo-4000034222,"Scaevola L.",accepted,genus,Goodeniaceae,wfo-4000034222,0,PIT
+wfo-4000033961,"Santalum L.",accepted,genus,Santalaceae,wfo-4000033961,0,PIT
+wfo-4000033729,"Saccharum L.",accepted,genus,Poaceae,wfo-4000033729,0,PIT
+wfo-4000031849,"Psydrax Gaertn.",accepted,genus,Rubiaceae,wfo-4000031849,0,PIT
+wfo-4000031762,"Psidium L.",accepted,genus,Myrtaceae,wfo-4000031762,0,PIT
+wfo-4000031808,"Psilotum Sw.",accepted,genus,Psilotaceae,wfo-4000031808,0,PIT
+wfo-4000035327,"Sideroxylon L.",accepted,genus,Sapotaceae,wfo-4000035327,0,PIT
+wfo-4000035076,"Senna Mill.",accepted,genus,Fabaceae,wfo-4000035076,0,PIT
+wfo-4000035197,"Sesuvium L.",accepted,genus,Aizoaceae,wfo-4000035197,0,PIT
+wfo-4000035304,"Sida L.",accepted,genus,Malvaceae,wfo-4000035304,0,PIT
+wfo-4000035346,"Sigesbeckia L.",accepted,genus,Asteraceae,wfo-4000035346,0,PIT
+wfo-4000035199,"Setaria P.Beauv.",accepted,genus,Poaceae,wfo-4000035199,0,PIT
+wfo-4000035060,"Senecio L.",accepted,genus,Asteraceae,wfo-4000035060,0,PIT
+wfo-4000019763,"Kadua Cham. & Schltdl.",accepted,genus,Rubiaceae,wfo-4000019763,0,PIT
+wfo-4000019411,"Ixora L.",accepted,genus,Rubiaceae,wfo-4000019411,0,PIT
+wfo-4000019160,"Ipomoea L.",accepted,genus,Convolvulaceae,wfo-4000019160,0,PIT
+wfo-4000018857,"Hypolepis Bernh.",accepted,genus,Dennstaedtiaceae,wfo-4000018857,0,PIT
+wfo-4000021390,"Lepturus R.Br.",accepted,genus,Poaceae,wfo-4000021390,0,PIT
+wfo-4000021482,"Leucaena Benth.",accepted,genus,Fabaceae,wfo-4000021482,0,PIT
+wfo-4000020181,"Korthalsella Tiegh.",accepted,genus,Santalaceae,wfo-4000020181,0,PIT
+wfo-4000020328,"Lablab Adans.",accepted,genus,Fabaceae,wfo-4000020328,0,PIT
+wfo-4000020568,"Lantana L.",accepted,genus,Verbenaceae,wfo-4000020568,0,PIT
+wfo-4000022495,"Lycium L.",accepted,genus,Solanaceae,wfo-4000022495,0,PIT
+wfo-4000022170,"Lonicera L.",accepted,genus,Caprifoliaceae,wfo-4000022170,0,PIT
+wfo-4000018148,"Homalium Jacq.",accepted,genus,Salicaceae,wfo-4000018148,0,PIT
+wfo-4000021089,"Lepidium L.",accepted,genus,Brassicaceae,wfo-4000021089,0,PIT
+wfo-4000041167,"Zea L.",accepted,genus,Poaceae,wfo-4000041167,0,PIT
+wfo-4000041044,"Xylosma G.Forst.",accepted,genus,Salicaceae,wfo-4000041044,0,PIT
+wfo-4000041232,"Zingiber Mill.",accepted,genus,Zingiberaceae,wfo-4000041232,0,PIT
+wfo-4000040140,"Verbena L.",accepted,genus,Verbenaceae,wfo-4000040140,0,PIT
+wfo-4000029927,"Pittosporum Banks ex Gaertn.",accepted,genus,Pittosporaceae,wfo-4000029927,0,PIT
+wfo-4000029881,"Pisonia Plum. ex L.",accepted,genus,Nyctaginaceae,wfo-4000029881,0,"PIT,PIT"
+wfo-4000030044,"Plantago L.",accepted,genus,Plantaginaceae,wfo-4000030044,0,PIT
+wfo-4000029389,"Phyllanthus L.",accepted,genus,Phyllanthaceae,wfo-4000029389,0,PIT
+wfo-4000028846,"Persea Mill.",accepted,genus,Lauraceae,wfo-4000028846,0,PIT
+wfo-4000028681,"Peperomia Ruiz & Pav.",accepted,genus,Piperaceae,wfo-4000028681,0,PIT
+wfo-4000028296,"Passiflora L.",accepted,genus,Passifloraceae,wfo-4000028296,0,PIT
+wfo-4000028527,"Pemphis J.R.Forst. & G.Forst.",accepted,genus,Lythraceae,wfo-4000028527,0,PIT
+wfo-4000028287,"Paspalum L.",accepted,genus,Poaceae,wfo-4000028287,0,PIT
+wfo-4000027521,"Oxalis L.",accepted,genus,Oxalidaceae,wfo-4000027521,0,PIT
+wfo-4000027407,"Osteomeles Lindl.",accepted,genus,Rosaceae,wfo-4000027407,0,PIT
+wfo-4000026984,"Oplismenus P.Beauv.",accepted,genus,Poaceae,wfo-4000026984,0,PIT
+wfo-4000027868,"Pandanus Parkinson",accepted,genus,Pandanaceae,wfo-4000027868,0,PIT
+wfo-4000030816,"Polyscias J.R.Forst. & G.Forst.",accepted,genus,Araliaceae,wfo-4000030816,0,PIT
+wfo-4000031100,"Premna L.",accepted,genus,Lamiaceae,wfo-4000031100,0,PIT
+wfo-4000030996,"Portulaca L.",accepted,genus,Portulacaceae,wfo-4000030996,0,PIT
+wfo-4000031211,"Procris Comm. ex Juss.",accepted,genus,Urticaceae,wfo-4000031211,0,PIT
+wfo-4000025199,"Myrsine L.",accepted,genus,Primulaceae,wfo-4000025199,0,PIT
+wfo-4000026919,"Operculina Silva Manso",accepted,genus,Convolvulaceae,wfo-4000026919,0,PIT
+wfo-4000025932,"Nephroia Lour.",accepted,genus,Menispermaceae,wfo-4000025932,0,PIT
+wfo-4000025980,"Nesogenes A.DC.",accepted,genus,Orobanchaceae,wfo-4000025980,0,PIT
+wfo-4000025936,"Nephrolepis Schott",accepted,genus,Nephrolepidaceae,wfo-4000025936,0,PIT
+wfo-4000026097,"Nicotiana L.",accepted,genus,Solanaceae,wfo-4000026097,0,PIT
+wfo-4000024368,"Mirabilis L.",accepted,genus,Nyctaginaceae,wfo-4000024368,0,PIT
+wfo-4000024850,"Morinda L.",accepted,genus,Rubiaceae,wfo-4000024850,0,PIT
+wfo-4000022985,"Malvastrum A.Gray",accepted,genus,Malvaceae,wfo-4000022985,0,PIT
+wfo-4000024217,"Microsorum Link",accepted,genus,Polypodiaceae,wfo-4000024217,0,"PIT,PIT"
+wfo-4000023954,"Metrosideros Banks ex Gaertn.",accepted,genus,Myrtaceae,wfo-4000023954,0,PIT
+wfo-4000023828,"Meryta J.R.Forst. & G.Forst.",accepted,genus,Araliaceae,wfo-4000023828,0,PIT
+wfo-0000536476,"Angelonia biflora Benth.",accepted,species,Plantaginaceae,wfo-0000536476,0,PIT
+wfo-0000528483,"Alternanthera brasiliana (L.) Kuntze",accepted,species,Amaranthaceae,"wfo-0000528483,wfo-0001046272",0,"PIT,PIT"
+wfo-0000526844,"Allophylus rhomboidalis Radlk.",accepted,species,Sapindaceae,wfo-0000526844,0,PIT
+wfo-0000540700,"Apium prostratum Labill. ex Vent.",accepted,species,Apiaceae,wfo-0000540700,0,PIT
+wfo-0000538920,"Antigonon leptopus Hook. & Arn.",accepted,species,Polygonaceae,wfo-0000538920,0,PIT
+wfo-0000530552,"Amaranthus viridis L.",accepted,species,Amaranthaceae,wfo-0000530552,0,PIT
+wfo-0000613437,"Coccoloba uvifera (L.) L.",accepted,species,Polygonaceae,wfo-0000613437,0,PIT
+wfo-0000487437,"Pittosporum arborescens Rich. ex A.Gray",accepted,species,Pittosporaceae,wfo-0000487437,0,PIT
+wfo-0000486544,"Plantago major L.",accepted,species,Plantaginaceae,wfo-0000486544,0,PIT
+wfo-0000484425,"Portulaca oleracea L.",accepted,species,Portulacaceae,"wfo-0000484425,wfo-0001105260",0,"PIT,PIT"
+wfo-0000497395,"Scaevola paulayi Fosberg",accepted,species,Goodeniaceae,wfo-0000497395,0,PIT
+wfo-0000492984,"Santalum insulare Bert. ex A.DC.",accepted,species,Santalaceae,wfo-0000492984,0,PIT
+wfo-0000492128,"Suriana maritima L.",accepted,species,Surianaceae,wfo-0000492128,0,PIT
+wfo-0000516177,"Achyranthes aspera L.",accepted,species,Amaranthaceae,"wfo-0000516177,wfo-0001046217",0,"PIT,PIT"
+wfo-0000512199,"Abutilon pitcairnense Fosberg",accepted,species,Malvaceae,wfo-0000512199,0,PIT
+wfo-0000505360,"Sida rhombifolia L.",accepted,species,Malvaceae,wfo-0000505360,0,PIT
+wfo-0000465160,"Persea americana Mill.",accepted,species,Lauraceae,wfo-0000465160,0,PIT
+wfo-0000480248,"Passiflora laurifolia L.",accepted,species,Passifloraceae,wfo-0000480248,0,PIT
+wfo-0000480223,"Passiflora maliformis L.",accepted,species,Passifloraceae,wfo-0000480223,0,PIT
+wfo-0000477960,"Peperomia pitcairnensis C.DC.",accepted,species,Piperaceae,wfo-0000477960,0,PIT
+wfo-0000477829,"Peperomia rapensis F.Br.",accepted,species,Piperaceae,wfo-0000477829,0,PIT
+wfo-0000478446,"Peperomia hendersonensis Yunck.",accepted,species,Piperaceae,wfo-0000478446,0,PIT
+wfo-0000477565,"Peperomia leptostachya Hook. & Arn.",accepted,species,Piperaceae,wfo-0000477565,0,PIT
+wfo-0000568110,"Boerhavia tetrandra G.Forst.",accepted,species,Nyctaginaceae,wfo-0000568110,0,PIT
+wfo-0000567798,"Tacca leontopetaloides (L.) Kuntze",accepted,species,Dioscoreaceae,wfo-0000567798,0,PIT
+wfo-0000550425,"Artocarpus altilis (Parkinson) Fosberg",accepted,species,Moraceae,wfo-0000550425,0,PIT
+wfo-0000581184,"Calophyllum inophyllum L.",accepted,species,Calophyllaceae,wfo-0000581184,0,PIT
+wfo-0000572577,"Broussonetia papyrifera (L.) Vent.",accepted,species,Moraceae,wfo-0000572577,0,PIT
+wfo-0000594447,"Ceodes umbellifera J.R.Forst. & G.Forst.",unplaced,species,,wfo-0000594447,0,PIT
+wfo-0000593676,"Celtis pacifica Planch.",accepted,species,Cannabaceae,wfo-0000593676,0,PIT
+wfo-0000590362,"Tradescantia zebrina var. zebrina ",accepted,variety,Commelinaceae,wfo-0000590362,0,PIT
+wfo-0000590663,"Casuarina equisetifolia L.",accepted,species,Casuarinaceae,wfo-0000590663,0,PIT
+wfo-0000589782,"Cassytha filiformis L.",accepted,species,Lauraceae,wfo-0000589782,0,PIT
+wfo-0000590331,"Tradescantia zebrina Heynh. ex Bosse",accepted,species,Commelinaceae,wfo-0000590331,0,PIT
+wfo-0000588263,"Carpobrotus edulis (L.) N.E.Br.",accepted,species,Aizoaceae,wfo-0000588263,0,PIT
+wfo-0001060432,"Senna gaudichaudii (Hook. & Arn.) H.S.Irwin & Barneby",accepted,species,Fabaceae,wfo-0001060432,0,PIT
+wfo-0001043025,"Gynochthodes myrtifolia (A.Gray) Razafim. & B.Bremer",accepted,species,Rubiaceae,wfo-0001043025,0,PIT
+wfo-0001065157,"Scaevola taccada (Gaertn.) Roxb.",accepted,species,Goodeniaceae,wfo-0001065157,0,PIT
+wfo-0001075872,"Pemphis acidula J.R.Forst. & G.Forst.",accepted,species,Lythraceae,wfo-0001075872,0,PIT
+wfo-0001076664,"Malvastrum coromandelianum subsp. coromandelianum ",accepted,subspecies,Malvaceae,wfo-0001076664,0,PIT
+wfo-0001077671,"Sida rhombifolia var. rhombifolia ",accepted,variety,Malvaceae,wfo-0001077671,0,PIT
+wfo-0001068887,"Cyclospermum leptophyllum var. leptophyllum ",accepted,variety,Apiaceae,wfo-0001068887,0,PIT
+wfo-0001065325,"Hernandia ovigera L.",accepted,species,Hernandiaceae,wfo-0001065325,0,PIT
+wfo-0001013726,"Osteomeles anthyllidifolia (Sm.) Lindl.",accepted,species,Rosaceae,wfo-0001013726,0,PIT
+wfo-0001025878,"Solanum americanum Mill.",accepted,species,Solanaceae,wfo-0001025878,0,PIT
+wfo-0001032453,"Solanum viride Spreng.",accepted,species,Solanaceae,wfo-0001032453,0,PIT
+wfo-0001030814,"Solanum repandum G.Forst.",accepted,species,Solanaceae,wfo-0001030814,0,PIT
+wfo-0001029216,"Solanum lycopersicum L.",accepted,species,Solanaceae,wfo-0001029216,0,PIT
+wfo-0001030090,"Solanum opacum A.Braun & C.D.Bouché",accepted,species,Solanaceae,wfo-0001030090,0,PIT
+wfo-0001022719,"Lycium carolinianum Walter",accepted,species,Solanaceae,wfo-0001022719,0,PIT
+wfo-0001023987,"Nicotiana tabacum L.",accepted,species,Solanaceae,wfo-0001023987,0,PIT
+wfo-0001109330,"Asplenium lobulatum Mett.",accepted,species,Aspleniaceae,wfo-0001109330,0,PIT
+wfo-0001109172,"Nephrolepis cordifolia (L.) C.Presl",accepted,species,Nephrolepidaceae,wfo-0001109172,0,PIT
+wfo-0001109343,"Asplenium polyodon G.Forst.",accepted,species,Aspleniaceae,wfo-0001109343,0,PIT
+wfo-0001109174,"Nephrolepis hirsutula (G.Forst.) C.Presl",accepted,species,Nephrolepidaceae,wfo-0001109174,0,PIT
+wfo-0001109597,"Psilotum nudum (L.) P.Beauv.",accepted,species,Psilotaceae,wfo-0001109597,0,PIT
+wfo-0001109990,"Asplenium australasicum Hook.",accepted,species,Aspleniaceae,wfo-0001109990,0,PIT
+wfo-0001111449,"Davallia solida (Forst.) Sw.",accepted,species,Davalliaceae,wfo-0001111449,0,PIT
+wfo-0001107369,"Nephrolepis biserrata (Sw.) Schott",accepted,species,Nephrolepidaceae,wfo-0001107369,0,PIT
+wfo-0000976249,"Guettarda speciosa L.",accepted,species,Rubiaceae,wfo-0000976249,0,PIT
+wfo-0001005541,"Fragaria × ananassa (Duchesne ex Weston) Duchesne ex Rozier",accepted,species,Rosaceae,wfo-0001005541,0,PIT
+wfo-0000963920,"Euphorbia peplus L.",accepted,species,Euphorbiaceae,wfo-0000963920,0,PIT
+wfo-0000962575,"Euphorbia hirta L.",accepted,species,Euphorbiaceae,wfo-0000962575,0,PIT
+wfo-0000958813,"Eugenia reinwardtiana (Blume) DC.",accepted,species,Myrtaceae,wfo-0000958813,0,PIT
+wfo-0000959411,"Eugenia uniflora L.",accepted,species,Myrtaceae,wfo-0000959411,0,PIT
+wfo-0000956528,"Alyxia stellata Roem. & Schult.",accepted,species,Apocynaceae,wfo-0000956528,0,PIT
+wfo-0000963925,"Euphorbia peplus var. peplus ",accepted,variety,Euphorbiaceae,wfo-0000963925,0,PIT
+wfo-0000965115,"Euphorbia tinianensis Hosok.",accepted,species,Euphorbiaceae,wfo-0000965115,0,PIT
+wfo-0001107210,"Arachniodes aristata (G.Forst.) Tindale",accepted,species,Dryopteridaceae,wfo-0001107210,0,PIT
+wfo-0001107285,"Dicranopteris linearis (Burm.f.) Underw.",accepted,species,Gleicheniaceae,"wfo-0001107285,wfo-0001117735",0,"PIT,PIT"
+wfo-0001096754,"Digitaria setigera var. setigera ",accepted,variety,Poaceae,wfo-0001096754,0,PIT
+wfo-0001095993,"Coix lacryma-jobi var. lacryma-jobi ",accepted,variety,Poaceae,wfo-0001095993,0,PIT
+wfo-0001096778,"Zea mays subsp. mays ",accepted,subspecies,Poaceae,wfo-0001096778,0,PIT
+wfo-0001105004,"Portulaca lutea Sol. ex G.Forst.",accepted,species,Portulacaceae,wfo-0001105004,0,PIT
+wfo-0001442279,"Nephrolepis cordifolia var. cordifolia ",deprecated,variety,,wfo-0001442279,0,PIT
+wfo-0001436186,"Sesuvium portulacastrum subsp. portulacastrum ",accepted,subspecies,Aizoaceae,wfo-0001436186,0,PIT
+wfo-0001429156,"Cyperus mindorensis (Steud.) Huygh",accepted,species,Cyperaceae,wfo-0001429156,0,PIT
+wfo-0001429040,"Guilandina bonduc L.",accepted,species,Fabaceae,wfo-0001429040,0,PIT
+wfo-4000004873,"Boerhavia L.",accepted,genus,Nyctaginaceae,wfo-4000004873,0,PIT
+wfo-4000004744,"Blechnum L.",accepted,genus,Blechnaceae,wfo-4000004744,0,PIT
+wfo-4000003191,"Artocarpus J.R.Forst. & G.Forst.",accepted,genus,Moraceae,wfo-4000003191,0,PIT
+wfo-4000005505,"Broussonetia L'Hér. ex Vent.",accepted,genus,Moraceae,wfo-4000005505,0,PIT
+wfo-4000002668,"Apium L.",accepted,genus,Apiaceae,wfo-4000002668,0,PIT
+wfo-4000002821,"Arachniodes Blume",accepted,genus,Dryopteridaceae,wfo-4000002821,0,PIT
+wfo-4000002487,"Antigonon Endl.",accepted,genus,Polygonaceae,wfo-4000002487,0,PIT
+wfo-4000002346,"Anredera Juss.",accepted,genus,Basellaceae,wfo-4000002346,0,PIT
+wfo-4000004584,"Bidens L.",accepted,genus,Asteraceae,wfo-4000004584,0,PIT
+wfo-4000003972,"Ballota L.",accepted,genus,Lamiaceae,wfo-4000003972,0,PIT
+wfo-4000004242,"Bauhinia L.",accepted,genus,Fabaceae,wfo-4000004242,0,PIT
+wfo-4000003575,"Athyrium Roth",accepted,genus,Athyriaceae,wfo-4000003575,0,PIT
+wfo-4000003342,"Asplenium L.",accepted,genus,Aspleniaceae,wfo-4000003342,0,PIT
+wfo-4000006171,"Calophyllum L.",accepted,genus,Calophyllaceae,wfo-4000006171,0,PIT
+wfo-0001363125,"Capparis spinosa subsp. cordifolia (Lam.) Fici",accepted,subspecies,Capparaceae,wfo-0001363125,0,PIT
+wfo-0001383811,"Cyanthillium cinereum var. parviflorum (Reinw. ex Blume) Karthik. & Moorthy",accepted,variety,Asteraceae,wfo-0001383811,0,PIT
+wfo-0001375294,"Pneumatopteris costata var. hispida Holttum",unplaced,variety,,wfo-0001375294,0,PIT
+wfo-0001372506,"Cyperus brevifolius var. brevifolius ",accepted,variety,Cyperaceae,wfo-0001372506,0,PIT
+wfo-0001388861,"Santalum insulare var. hendersonense (F.Br.) Fosberg & Sachet",accepted,variety,Santalaceae,wfo-0001388861,0,PIT
+wfo-0001368172,"Hibiscus tiliaceus subsp. tiliaceus ",accepted,subspecies,Malvaceae,wfo-0001368172,0,PIT
+wfo-0001367379,"Apium prostratum subsp. prostratum ",accepted,subspecies,Apiaceae,wfo-0001367379,0,PIT
+wfo-0001421768,"Heliotropium arboreum (Blanco) Mabb.",accepted,species,Heliotropiaceae,wfo-0001421768,0,PIT
+wfo-1000044942,"Procris pedunculata (J.R.Forst. & G.Forst.) Wedd.",accepted,species,Urticaceae,wfo-1000044942,0,PIT
+wfo-1000054538,"Euphorbia sparrmanni Boiss.",accepted,species,Euphorbiaceae,wfo-1000054538,0,PIT
+wfo-1200011464,"Xylosma suaveolens subsp. haroldii Sleumer",unplaced,subspecies,,wfo-1200011464,0,PIT
+wfo-1200011860,"Bidens hendersonensis var. oenoensis Sherff",unplaced,variety,,wfo-1200011860,0,PIT
+wfo-1000023753,"Nephroia orbiculata (L.) L.Lian & Wei Wang",accepted,species,Menispermaceae,wfo-1000023753,0,PIT
+wfo-4000001413,"Alternanthera Forssk.",accepted,genus,Amaranthaceae,wfo-4000001413,0,PIT
+wfo-4000001444,"Alyxia Banks ex R.Br.",accepted,genus,Apocynaceae,wfo-4000001444,0,PIT
+wfo-4000001158,"Aleurites J.R.Forst. & G.Forst.",accepted,genus,Euphorbiaceae,wfo-4000001158,0,PIT
+wfo-4000001466,"Amaranthus L.",accepted,genus,Amaranthaceae,wfo-4000001466,0,PIT
+wfo-4000001292,"Allophylus L.",accepted,genus,Sapindaceae,wfo-4000001292,0,PIT
+wfo-4000000060,"Abrus Adans.",accepted,genus,Fabaceae,wfo-4000000060,0,PIT
+wfo-4000000069,"Abutilon Mill.",accepted,genus,Malvaceae,wfo-4000000069,0,PIT
+wfo-4000000251,"Achyranthes L.",accepted,genus,Amaranthaceae,wfo-4000000251,0,PIT
+wfo-4000002090,"Angelonia Bonpl.",accepted,genus,Plantaginaceae,wfo-4000002090,0,PIT
+wfo-4000002097,"Angiopteris Hoffm.",accepted,genus,Marattiaceae,wfo-4000002097,0,PIT
+wfo-0000390601,"Dioscorea esculenta (Lour.) Burkill",accepted,species,Dioscoreaceae,wfo-0000390601,0,PIT
+wfo-0000388864,"Dioscorea alata L.",accepted,species,Dioscoreaceae,wfo-0000388864,0,PIT
+wfo-0000387203,"Oxalis corniculata L.",accepted,species,Oxalidaceae,wfo-0000387203,0,PIT
+wfo-0000358666,"Commelina diffusa subsp. diffusa Burm. f.",accepted,subspecies,Commelinaceae,wfo-0000358666,0,PIT
+wfo-0000358648,"Commelina diffusa Burm.f.",accepted,species,Commelinaceae,wfo-0000358648,0,PIT
+wfo-0000358253,"Lepidium didymum L.",accepted,species,Brassicaceae,wfo-0000358253,0,PIT
+wfo-0000358553,"Lepidium bidentatum Montin",accepted,species,Brassicaceae,wfo-0000358553,0,PIT
+wfo-0000359579,"Lonicera japonica Thunb.",accepted,species,Caprifoliaceae,wfo-0000359579,0,PIT
+wfo-0000368885,"Cyperus brevifolius (Rottb.) Hassk.",accepted,species,Cyperaceae,wfo-0000368885,0,PIT
+wfo-0000365771,"Curcuma longa L.",accepted,species,Zingiberaceae,wfo-0000365771,0,PIT
+wfo-0000375604,"Cyperus javanicus Houtt.",accepted,species,Cyperaceae,wfo-0000375604,0,PIT
+wfo-0000377428,"Cyperus macrophyllus (Brongn.) Boeckeler",accepted,species,Cyperaceae,wfo-0000377428,0,PIT
+wfo-0000432992,"Sesuvium portulacastrum (L.) L.",accepted,species,Aizoaceae,wfo-0000432992,0,PIT
+wfo-0000332038,"Verbena litoralis Kunth",accepted,species,Verbenaceae,wfo-0000332038,0,PIT
+wfo-0000336745,"Psydrax odorata subsp. odorata ",accepted,subspecies,Rubiaceae,wfo-0000336745,0,PIT
+wfo-0000343805,"Canna indica L.",accepted,species,Cannaceae,wfo-0000343805,0,PIT
+wfo-0000455933,"Thespesia populnea Sol. ex Corrêa",accepted,species,Malvaceae,wfo-0000455933,0,PIT
+wfo-0000448428,"Mirabilis jalapa L.",accepted,species,Nyctaginaceae,wfo-0000448428,0,PIT
+wfo-0000449102,"Myrsine hosakae H.St.John",accepted,species,Primulaceae,wfo-0000449102,0,PIT
+wfo-0000449486,"Malvastrum coromandelianum (L.) Garcke",accepted,species,Malvaceae,wfo-0000449486,0,PIT
+wfo-0000406800,"Terminalia catappa L.",accepted,species,Combretaceae,wfo-0000406800,0,PIT
+wfo-0000419912,"Fimbristylis cymosa subsp. umbellatocapitata (Hillebr.) T.Koyama",accepted,subspecies,Cyperaceae,wfo-0000419912,0,PIT
+wfo-0000419850,"Fimbristylis cymosa R.Br.",accepted,species,Cyperaceae,wfo-0000419850,0,PIT
+wfo-0001358466,"Hernandia ovigera subsp. stokesii (F.Br.) J.Florence",accepted,subspecies,Hernandiaceae,wfo-0001358466,0,PIT
+wfo-0001297273,"Ipomoea violacea L.",accepted,species,Convolvulaceae,wfo-0001297273,0,PIT
+wfo-0001296688,"Operculina turpethum (L.) Silva Manso",accepted,species,Convolvulaceae,wfo-0001296688,0,PIT
+wfo-0001297295,"Ipomoea indica (Burm.) Merr.",accepted,species,Convolvulaceae,wfo-0001297295,0,PIT
+wfo-0001297242,"Ipomoea alba L.",accepted,species,Convolvulaceae,wfo-0001297242,0,PIT
+wfo-0001276588,"Nephrolepis brownii (Desv.) Hovenkamp & Miyam.",accepted,species,Nephrolepidaceae,wfo-0001276588,0,PIT
+wfo-0001252763,"Athyrium pitcairnense Copel.",accepted,species,Athyriaceae,wfo-0001252763,0,PIT
+wfo-0001252746,"Angiopteris chauliodonta Copel.",accepted,species,Marattiaceae,wfo-0001252746,0,PIT
+wfo-0001227970,"Procris pedunculata var. pedunculata ",accepted,variety,Urticaceae,wfo-0001227970,0,PIT
+wfo-0001220933,"Triumfetta procumbens G.Forst.",accepted,species,Malvaceae,wfo-0001220933,0,PIT
+wfo-0001237904,"Pisonia grandis R.Br.",accepted,species,Nyctaginaceae,wfo-0001237904,0,PIT
+wfo-0001124387,"Sphaeropteris medullaris (G.Forst.) Bernh.",accepted,species,Cyatheaceae,wfo-0001124387,0,PIT
+wfo-0001116633,"Hypolepis tenuifolia (Forst.) Bernh.",accepted,species,Dennstaedtiaceae,wfo-0001116633,0,PIT
+wfo-0001117898,"Ctenitis cumingii Holttum",accepted,species,Dryopteridaceae,wfo-0001117898,0,PIT
+wfo-0001327178,"Asplenium australasicum f. australasicum ",unplaced,form,,wfo-0001327178,0,PIT
+wfo-0001319200,"Psidium cattleyanum Sabine",accepted,species,Myrtaceae,wfo-0001319200,0,PIT
+wfo-0001316375,"Plantago major subsp. major ",accepted,subspecies,Plantaginaceae,wfo-0001316375,0,PIT
+wfo-0000888111,"Paspalum orbiculare G.Forst.",accepted,species,Poaceae,wfo-0000888111,0,PIT
+wfo-0000878085,"Lepturus repens (G.Forst.) R.Br.",accepted,species,Poaceae,wfo-0000878085,0,PIT
+wfo-0000887479,"Paspalum conjugatum P.J.Bergius",accepted,species,Poaceae,wfo-0000887479,0,PIT
+wfo-0000882092,"Oplismenus hirtellus (L.) P.Beauv.",accepted,species,Poaceae,wfo-0000882092,0,PIT
+wfo-0000860428,"Coix lacryma-jobi L.",accepted,species,Poaceae,wfo-0000860428,0,PIT
+wfo-0000861178,"Cynodon dactylon (L.) Pers.",accepted,species,Poaceae,wfo-0000861178,0,PIT
+wfo-0000865718,"Eleusine indica (L.) Gaertn.",accepted,species,Poaceae,wfo-0000865718,0,PIT
+wfo-0000864407,"Digitaria setigera Roth",accepted,species,Poaceae,wfo-0000864407,0,PIT
+wfo-0000858568,"Cenchrus caliculatus Cav.",accepted,species,Poaceae,wfo-0000858568,0,PIT
+wfo-0000834469,"Cerbera manghas L.",accepted,species,Apocynaceae,wfo-0000834469,0,PIT
+wfo-0000940858,"Aleurites moluccanus (L.) Willd.",accepted,species,Euphorbiaceae,wfo-0000940858,0,PIT
+wfo-0000933900,"Cyclophyllum barbatum (G.Forst.) N.Hallé & J.Florence",accepted,species,Rubiaceae,wfo-0000933900,0,PIT
+wfo-0000808948,"Lantana strigocamara R.W.Sanders",accepted,species,Verbenaceae,wfo-0000808948,0,PIT
+wfo-0000810210,"Sideroxylon st-johnianum (H.J.Lam & B.Meeuse) Smedmark & Anderb.",accepted,species,Sapotaceae,wfo-0000810210,0,PIT
+wfo-0000822997,"Anredera cordifolia (Ten.) Steenis",accepted,species,Basellaceae,wfo-0000822997,0,PIT
+wfo-0000807330,"Zingiber zerumbet subsp. zerumbet ",accepted,subspecies,Zingiberaceae,wfo-0000807330,0,PIT
+wfo-0000896660,"Saccharum officinarum L.",accepted,species,Poaceae,wfo-0000896660,0,PIT
+wfo-0000903686,"Thuarea involuta (G.Forst.) R.Br. ex Sm.",accepted,species,Poaceae,wfo-0000903686,0,PIT
+wfo-0000901192,"Sporobolus indicus (L.) R.Br.",accepted,species,Poaceae,wfo-0000901192,0,PIT
+wfo-0000899661,"Setaria verticillata (L.) P.Beauv.",accepted,species,Poaceae,wfo-0000899661,0,PIT
+wfo-0000900184,"Sorghum bicolor (L.) Moench",accepted,species,Poaceae,"wfo-0000900184,wfo-0000908327",0,"PIT,PIT"
+wfo-0000901113,"Sporobolus elongatus R.Br.",accepted,species,Poaceae,wfo-0000901113,0,PIT
+wfo-0000900376,"Sorghum halepense (L.) Pers.",accepted,species,Poaceae,wfo-0000900376,0,PIT
+wfo-0000899491,"Setaria pumila (Poir.) Roem. & Schult.",accepted,species,Poaceae,wfo-0000899491,0,PIT
+wfo-0000903870,"Xylosma suaveolens (J.R.Forst. & G.Forst.) G.Forst.",accepted,species,Salicaceae,wfo-0000903870,0,PIT
+wfo-0000907754,"Zea mays L.",accepted,species,Poaceae,wfo-0000907754,0,PIT
+wfo-0000926371,"Homalium taypau H.St.John",accepted,species,Salicaceae,wfo-0000926371,0,PIT
+wfo-0000919447,"Casuarina equisetifolia subsp. equisetifolia ",accepted,subspecies,Casuarinaceae,wfo-0000919447,0,PIT
+wfo-0000922003,"Coprosma benefica W.R.B.Oliv.",accepted,species,Rubiaceae,wfo-0000922003,0,PIT
+wfo-0000718388,"Heliotropium anomalum Hook. & Arn.",accepted,species,Heliotropiaceae,wfo-0000718388,0,PIT
+wfo-0000706024,"Gomphrena globosa L.",accepted,species,Amaranthaceae,wfo-0000706024,0,PIT
+wfo-0000707843,"Gossypium barbadense L.",accepted,species,Malvaceae,wfo-0000707843,0,PIT
+wfo-0000696293,"Geniostoma rupestre var. glaberrimum (Benth.) B.J.Conn",accepted,variety,Loganiaceae,wfo-0000696293,0,PIT
+wfo-0000696286,"Geniostoma rupestre J.R.Forst. & G.Forst.",accepted,species,Loganiaceae,wfo-0000696286,0,PIT
+wfo-0000689860,"Ficus prolixa G.Forst.",accepted,species,Moraceae,wfo-0000689860,0,PIT
+wfo-0000670203,"Epiphyllum oxypetalum (DC.) Haw.",accepted,species,Cactaceae,wfo-0000670203,0,PIT
+wfo-0000765158,"Dianella adenanthera (G.Forst.) R.J.F.Hend.",accepted,species,Asphodelaceae,wfo-0000765158,0,PIT
+wfo-0000764396,"Crinum asiaticum L.",accepted,species,Amaryllidaceae,wfo-0000764396,0,PIT
+wfo-0000764243,"Cordyline fruticosa (L.) A.Chev.",accepted,species,Asparagaceae,wfo-0000764243,0,PIT
+wfo-0000725426,"Pandanus tectorius Parkinson ex Du Roi",accepted,species,Pandanaceae,wfo-0000725426,0,PIT
+wfo-0000723007,"Hibiscus rosa-sinensis L.",accepted,species,Malvaceae,wfo-0000723007,0,PIT
+wfo-0000720609,"Hernandia nymphaeifolia (C.Presl) Kubitzki",accepted,species,Hernandiaceae,wfo-0000720609,0,PIT
+wfo-0000726498,"Pandanus pitcairnensis H.St.John",accepted,species,Pandanaceae,wfo-0000726498,0,PIT
+wfo-0000772192,"Crinum asiaticum var. asiaticum ",accepted,variety,Amaryllidaceae,wfo-0000772192,0,PIT
+wfo-0000621005,"Cordia subcordata Lam.",accepted,species,Cordiaceae,wfo-0000621005,0,PIT
+wfo-0000626552,"Timonius uniflorus (Banks ex C.F.Gaertn.) Govaerts",accepted,species,Rubiaceae,wfo-0000626552,0,PIT
+wfo-0000628992,"Cucumis sativus L.",accepted,species,Cucurbitaceae,wfo-0000628992,0,PIT
+wfo-0000632147,"Cyclospermum leptophyllum (Pers.) Sprague ex Britton & P.Wilson",unplaced,species,,wfo-0000632147,0,PIT
+wfo-0000115943,"Bidens pilosa L.",accepted,species,Asteraceae,wfo-0000115943,0,PIT
+wfo-0000128966,"Bidens hendersonensis Sherff",accepted,species,Asteraceae,wfo-0000128966,0,PIT
+wfo-0000125921,"Senecio stokesii F.Br.",accepted,species,Asteraceae,wfo-0000125921,0,PIT
+wfo-0000181643,"Lablab purpureus subsp. purpureus ",accepted,subspecies,Fabaceae,wfo-0000181643,0,PIT
+wfo-0000179753,"Leucaena leucocephala subsp. leucocephala ",accepted,subspecies,Fabaceae,wfo-0000179753,0,PIT
+wfo-0000181193,"Erythrina variegata L.",accepted,species,Fabaceae,wfo-0000181193,0,PIT
+wfo-0000181603,"Lablab purpureus (L.) Sweet",accepted,species,Fabaceae,wfo-0000181603,0,PIT
+wfo-0000179155,"Centrosema pubescens Benth.",accepted,species,Fabaceae,wfo-0000179155,0,PIT
+wfo-0000177471,"Desmodium tortuosum (Sw.) DC.",accepted,species,Fabaceae,wfo-0000177471,0,PIT
+wfo-0000178702,"Abrus precatorius L.",accepted,species,Fabaceae,wfo-0000178702,0,PIT
+wfo-0000157610,"Operculina polynesica Staples",accepted,species,Convolvulaceae,wfo-0000157610,0,PIT
+wfo-0000159271,"Asplenium shuttleworthianum Kunze",accepted,species,Aspleniaceae,wfo-0000159271,0,PIT
+wfo-0000150260,"Pyrrosia serpens (G.Forst.) Ching",accepted,species,Polypodiaceae,wfo-0000150260,0,PIT
+wfo-0000148676,"Microsorum powellii (Baker) Copel.",accepted,species,Polypodiaceae,wfo-0000148676,0,PIT
+wfo-0000154508,"Diplazium harpeodes T.Moore",accepted,species,Athyriaceae,wfo-0000154508,0,PIT
+wfo-0000164084,"Leucaena leucocephala (Lam.) de Wit",accepted,species,Fabaceae,wfo-0000164084,0,PIT
+wfo-0000029724,"Capparis spinosa L.",accepted,species,Capparaceae,wfo-0000029724,0,PIT
+wfo-0000051035,"Cyanthillium cinereum (L.) H.Rob.",accepted,species,Asteraceae,wfo-0000051035,0,PIT
+wfo-0000082627,"Tagetes erecta L.",accepted,species,Asteraceae,wfo-0000082627,0,PIT
+wfo-0000071051,"Bidens hendersonensis var. hendersonensis ",accepted,variety,Asteraceae,wfo-0000071051,0,PIT
+wfo-0000069236,"Sonchus oleraceus L.",accepted,species,Asteraceae,wfo-0000069236,0,PIT
+wfo-0000075344,"Erigeron bonariensis L.",accepted,species,Asteraceae,wfo-0000075344,0,PIT
+wfo-0000014364,"Bidens mathewsii Sherff",accepted,species,Asteraceae,wfo-0000014364,0,PIT
+wfo-0000024575,"Sigesbeckia orientalis L.",accepted,species,Asteraceae,wfo-0000024575,0,PIT
+wfo-0000595577,"Cerastium fontanum subsp. vulgare (Hartm.) Greuter & Burdet",accepted,subspecies,Caryophyllaceae,wfo-0000595659,0,PIT
+wfo-0000516201,"Achyranthes aspera var. velutina (Hook. & Arn.) C.C.Towns.",accepted,variety,Amaranthaceae,wfo-0000516505,0,PIT
+wfo-0001225986,"Doodia media R.Br.",accepted,species,Blechnaceae,wfo-0001042234,0,PIT
+wfo-0000357921,"Korthalsella taenioides (Juss.) Endl.",accepted,species,Santalaceae,wfo-0001074456,0,PIT
+wfo-0001107365,"Microsorum scolopendria (Burm.f.) Copel.",accepted,species,Polypodiaceae,wfo-0001111519,0,PIT
+wfo-0000148652,"Microsorum grossum (Langsd. & Fisch.) S.B.Andrews",accepted,species,Polypodiaceae,wfo-0001286850,0,PIT
+wfo-0000151532,"Christella parasitica (L.) H.Lév.",accepted,species,Thelypteridaceae,wfo-0001252701,0,PIT
+wfo-0001115930,"Microsorum commutatum (Blume) Copel.",accepted,species,Polypodiaceae,wfo-0001233311,0,PIT
+wfo-0000900123,"Sorghum × drummondii (Nees ex Steud.) Millsp. & Chase",accepted,species,Poaceae,wfo-0000900186,0,PIT
+wfo-0000973160,"Glochidion comitum J.Florence",accepted,species,Phyllanthaceae,wfo-0000922438,0,PIT
+wfo-0000973487,"Glochidion pitcairnense (F.Br.) H.St.John",accepted,species,Phyllanthaceae,wfo-0000922414,0,PIT
+wfo-1000082889,"Sabdariffa australensis (Fosberg) R.L.Barrett & M.M.Hanes",accepted,species,Malvaceae,wfo-0000722315,0,PIT
+wfo-0000146292,"Polyphlebium endlicherianum (C.Presl) Ebihara & K.Iwats.",accepted,species,Hymenophyllaceae,wfo-0000146465,0,PIT
+wfo-0001359219,"Asplenium obtusatum subsp. northlandicum Brownsey",accepted,subspecies,Aspleniaceae,wfo-0000154464,0,PIT

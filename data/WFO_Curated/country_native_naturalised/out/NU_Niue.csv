@@ -1,0 +1,827 @@
+wfo_id,wfo_name,wfo_role,wfo_rank,wfo_family,recorded_as_wfo,GBIF_specimens_2026,WCVP_TDWG_2026
+wfo-0000943254,"Didymoplexis pallens Griff.",accepted,species,Orchidaceae,wfo-0000943254,0,NUE
+wfo-0000943244,"Didymoplexis micradenia (Rchb.f.) Hemsl.",accepted,species,Orchidaceae,wfo-0000943244,0,NUE
+wfo-0000938550,"Dendrobium biflorum (G.Forst.) Sw.",accepted,species,Orchidaceae,wfo-0000938550,0,NUE
+wfo-0000940858,"Aleurites moluccanus (L.) Willd.",accepted,species,Euphorbiaceae,wfo-0000940858,0,NUE
+wfo-0000949409,"Alocasia macrorrhizos (L.) G.Don",accepted,species,Araceae,wfo-0000949409,0,NUE
+wfo-0000946713,"Drypetes vitiensis Croizat",accepted,species,Putranjivaceae,wfo-0000946713,0,NUE
+wfo-0000808946,"Lantana camara subsp. aculeata (L.) R.W.Sanders",accepted,subspecies,Verbenaceae,wfo-0000808946,0,NUE
+wfo-0000813693,"Jasminum betchei F.Muell.",accepted,species,Oleaceae,wfo-0000813693,0,NUE
+wfo-0000822997,"Anredera cordifolia (Ten.) Steenis",accepted,species,Basellaceae,wfo-0000822997,0,NUE
+wfo-0000814079,"Jasminum didymum G.Forst.",accepted,species,Oleaceae,wfo-0000814079,0,NUE
+wfo-0000819476,"Catharanthus roseus var. roseus ",accepted,variety,Apocynaceae,wfo-0000819476,0,NUE
+wfo-0000819442,"Catharanthus roseus (L.) G.Don",accepted,species,Apocynaceae,wfo-0000819442,0,NUE
+wfo-0000807330,"Zingiber zerumbet subsp. zerumbet ",accepted,subspecies,Zingiberaceae,wfo-0000807330,0,NUE
+wfo-0000900184,"Sorghum bicolor (L.) Moench",accepted,species,Poaceae,"wfo-0000900184,wfo-0000908327,wfo-0001278196",0,"NUE,NUE,NUE"
+wfo-0000901129,"Sporobolus fertilis (Steud.) Clayton",accepted,species,Poaceae,wfo-0000901129,0,NUE
+wfo-0000901192,"Sporobolus indicus (L.) R.Br.",accepted,species,Poaceae,wfo-0000901192,0,NUE
+wfo-0000900931,"Sporobolus africanus (Poir.) Robyns & Tournay",accepted,species,Poaceae,wfo-0000900931,0,NUE
+wfo-0000900376,"Sorghum halepense (L.) Pers.",accepted,species,Poaceae,wfo-0000900376,0,NUE
+wfo-0000906811,"Urochloa distachya (L.) T.Q.Nguyen",accepted,species,Poaceae,wfo-0000906811,0,NUE
+wfo-0000903849,"Xylosma samoensis (Christoph.) Sleumer",accepted,species,Salicaceae,wfo-0000903849,0,NUE
+wfo-0000906831,"Urochloa glumaris (Trin.) Veldkamp",accepted,species,Poaceae,wfo-0000906831,0,NUE
+wfo-0000905170,"Codiaeum variegatum (L.) A.Juss.",accepted,species,Euphorbiaceae,wfo-0000905170,0,NUE
+wfo-0000904794,"Tripsacum andersonii J.R.Gray",accepted,species,Poaceae,wfo-0000904794,0,NUE
+wfo-0000905387,"Codiaeum variegatum var. variegatum ",accepted,variety,Euphorbiaceae,wfo-0000905387,0,NUE
+wfo-0000906864,"Urochloa mutica (Forssk.) T.Q.Nguyen",accepted,species,Poaceae,wfo-0000906864,0,NUE
+wfo-0000907754,"Zea mays L.",accepted,species,Poaceae,wfo-0000907754,0,NUE
+wfo-0000896660,"Saccharum officinarum L.",accepted,species,Poaceae,wfo-0000896660,0,NUE
+wfo-0000901632,"Stenotaphrum micranthum (Desv.) C.E.Hubb.",accepted,species,Poaceae,wfo-0000901632,0,NUE
+wfo-0000903570,"Cocos nucifera L.",accepted,species,Arecaceae,wfo-0000903570,0,NUE
+wfo-0000919447,"Casuarina equisetifolia subsp. equisetifolia ",accepted,subspecies,Casuarinaceae,wfo-0000919447,0,NUE
+wfo-0000925703,"Flacourtia rukam Zoll. & Moritzi",accepted,species,Salicaceae,wfo-0000925703,0,NUE
+wfo-0000913469,"Coleus amboinicus Lour.",accepted,species,Lamiaceae,wfo-0000913469,0,NUE
+wfo-0000917319,"Cenchrus purpureus (Schumach.) Morrone",accepted,species,Poaceae,wfo-0000917319,0,NUE
+wfo-0000917419,"Colocasia esculenta (L.) Schott",accepted,species,Araceae,wfo-0000917419,0,NUE
+wfo-0000916046,"Coleus scutellarioides (L.) Benth.",accepted,species,Lamiaceae,wfo-0000916046,0,NUE
+wfo-0000927017,"Crepidium resupinatum (G.Forst.) Szlach.",accepted,species,Orchidaceae,wfo-0000927017,0,NUE
+wfo-0000852795,"Axonopus compressus (Sw.) P.Beauv.",accepted,species,Poaceae,wfo-0000852795,0,NUE
+wfo-0000850932,"Arundo donax L.",accepted,species,Poaceae,wfo-0000850932,0,NUE
+wfo-0000830271,"Chionanthus vitiensis (Seem.) A.C.Sm.",accepted,species,Oleaceae,wfo-0000830271,0,NUE
+wfo-0000834572,"Jasminum didymum subsp. didymum ",accepted,subspecies,Oleaceae,wfo-0000834572,0,NUE
+wfo-0000882040,"Oplismenus compositus (L.) P.Beauv.",accepted,species,Poaceae,wfo-0000882040,0,NUE
+wfo-0000882092,"Oplismenus hirtellus (L.) P.Beauv.",accepted,species,Poaceae,wfo-0000882092,0,NUE
+wfo-0000880458,"Clerodendrum chinense (Osbeck) Mabb.",accepted,species,Lamiaceae,wfo-0000880458,0,NUE
+wfo-0000879553,"Melinis minutiflora P.Beauv.",accepted,species,Poaceae,wfo-0000879553,0,NUE
+wfo-0000880245,"Miscanthus floridulus (Labill.) Warb. ex K.Schum. & Lauterb.",accepted,species,Poaceae,wfo-0000880245,0,NUE
+wfo-0000878966,"Megathyrsus maximus (Jacq.) B.K.Simon & S.W.L.Jacobs",accepted,species,Poaceae,wfo-0000878966,0,NUE
+wfo-0000887479,"Paspalum conjugatum P.J.Bergius",accepted,species,Poaceae,wfo-0000887479,0,NUE
+wfo-0000886588,"Clerodendrum speciosissimum Drapiez",accepted,species,Lamiaceae,wfo-0000886588,0,NUE
+wfo-0000887560,"Paspalum dilatatum Poir.",accepted,species,Poaceae,wfo-0000887560,0,NUE
+wfo-0000876115,"Ischaemum aristatum L.",accepted,species,Poaceae,wfo-0000876115,0,NUE
+wfo-0000876169,"Ischaemum byrone (Trin.) Hitchc.",accepted,species,Poaceae,wfo-0000876169,0,NUE
+wfo-0000876325,"Ischaemum murinum G.Forst.",accepted,species,Poaceae,wfo-0000876325,0,NUE
+wfo-0000878085,"Lepturus repens (G.Forst.) R.Br.",accepted,species,Poaceae,wfo-0000878085,0,NUE
+wfo-0000888601,"Paspalum vaginatum Sw.",accepted,species,Poaceae,wfo-0000888601,0,NUE
+wfo-0000888111,"Paspalum orbiculare G.Forst.",accepted,species,Poaceae,wfo-0000888111,0,NUE
+wfo-0000859416,"Chloris barbata Sw.",accepted,species,Poaceae,wfo-0000859416,0,NUE
+wfo-0000858591,"Cenchrus echinatus L.",accepted,species,Poaceae,wfo-0000858591,0,NUE
+wfo-0000859711,"Chloris truncata R.Br.",accepted,species,Poaceae,wfo-0000859711,0,NUE
+wfo-0000858568,"Cenchrus caliculatus Cav.",accepted,species,Poaceae,wfo-0000858568,0,NUE
+wfo-0000859517,"Chloris gayana Kunth",accepted,species,Poaceae,wfo-0000859517,0,NUE
+wfo-0000859932,"Chrysopogon zizanioides (L.) Roberty",accepted,species,Poaceae,wfo-0000859932,0,NUE
+wfo-0000859797,"Chrysopogon aciculatus (Retz.) Trin.",accepted,species,Poaceae,wfo-0000859797,0,NUE
+wfo-0000858573,"Cenchrus ciliaris L.",accepted,species,Poaceae,wfo-0000858573,0,NUE
+wfo-0000858713,"Cenchrus setosus Sw.",accepted,species,Poaceae,wfo-0000858713,0,NUE
+wfo-0000858736,"Centotheca lappacea (L.) Desv.",accepted,species,Poaceae,wfo-0000858736,0,NUE
+wfo-0000863807,"Digitaria ciliaris (Retz.) Koeler",accepted,species,Poaceae,wfo-0000863807,0,NUE
+wfo-0000863549,"Dichanthium annulatum (Forssk.) Stapf",accepted,species,Poaceae,wfo-0000863549,0,NUE
+wfo-0000863560,"Dichanthium caricosum (L.) A.Camus",accepted,species,Poaceae,wfo-0000863560,0,NUE
+wfo-0000868064,"Eragrostis minor Host",accepted,species,Poaceae,wfo-0000868064,0,NUE
+wfo-0000860428,"Coix lacryma-jobi L.",accepted,species,Poaceae,wfo-0000860428,0,NUE
+wfo-0000861248,"Cynodon nlemfuensis Vanderyst",accepted,species,Poaceae,wfo-0000861248,0,NUE
+wfo-0000861178,"Cynodon dactylon (L.) Pers.",accepted,species,Poaceae,wfo-0000861178,0,NUE
+wfo-0000861056,"Cymbopogon nardus (L.) Rendle",accepted,species,Poaceae,wfo-0000861056,0,NUE
+wfo-0000861442,"Cyrtococcum oxyphyllum (Hochst. ex Steud.) Stapf",accepted,species,Poaceae,wfo-0000861442,0,NUE
+wfo-0000865236,"Echinochloa crus-galli (L.) P.Beauv.",accepted,species,Poaceae,"wfo-0000865236,wfo-0001095999",0,"NUE,NUE"
+wfo-0000865220,"Echinochloa colona (L.) Link",accepted,species,Poaceae,wfo-0000865220,0,NUE
+wfo-0000864520,"Digitaria violascens Link",accepted,species,Poaceae,wfo-0000864520,0,NUE
+wfo-0000864407,"Digitaria setigera Roth",accepted,species,Poaceae,wfo-0000864407,0,NUE
+wfo-0000865718,"Eleusine indica (L.) Gaertn.",accepted,species,Poaceae,wfo-0000865718,0,NUE
+wfo-1200028343,"Pipturus argenteus var. argenteus ",accepted,variety,Urticaceae,wfo-1200028343,0,NUE
+wfo-1200028357,"Pilea microphylla var. microphylla ",accepted,variety,Urticaceae,wfo-1200028357,0,NUE
+wfo-1000044942,"Procris pedunculata (J.R.Forst. & G.Forst.) Wedd.",accepted,species,Urticaceae,wfo-1000044942,0,NUE
+wfo-1000035741,"Paspalum thunbergii Kunth",accepted,species,Poaceae,wfo-1000035741,0,NUE
+wfo-1000035754,"Schleinitzia Warb.",unplaced,genus,,wfo-1000035754,0,NUE
+wfo-1200002576,"Grona heterocarpos var. strigosa (Meeuwen) H.Ohashi & K.Ohashi",accepted,variety,Fabaceae,wfo-1200002576,0,NUE
+wfo-1200011490,"Procris pedunculata var. ornata A.C.Sm.",accepted,variety,Urticaceae,wfo-1200011490,0,NUE
+wfo-1200011310,"Hernandia moerenhoutiana subsp. campanulata Kubitzki",accepted,subspecies,Hernandiaceae,wfo-1200011310,0,NUE
+wfo-1200011460,"Peperomia pallida var. niueana Yunck.",accepted,variety,Piperaceae,wfo-1200011460,0,NUE
+wfo-1000054538,"Euphorbia sparrmanni Boiss.",accepted,species,Euphorbiaceae,wfo-1000054538,0,NUE
+wfo-1000052957,"Eulophia picta (R.Br.) Ormerod",accepted,species,Orchidaceae,wfo-1000052957,0,NUE
+wfo-0001426232,"Phaius tankervilleae var. tankervilleae ",accepted,variety,Orchidaceae,wfo-0001426232,0,NUE
+wfo-0001426773,"Cenchrus setosus subsp. setosus ",accepted,subspecies,Poaceae,wfo-0001426773,0,NUE
+wfo-0001425745,"Asplenium aethiopicum subsp. aethiopicum ",accepted,subspecies,Aspleniaceae,wfo-0001425745,0,NUE
+wfo-0001423675,"Grona triflora (L.) H.Ohashi & K.Ohashi",accepted,species,Fabaceae,wfo-0001423675,0,NUE
+wfo-0001423638,"Grona heterocarpos (L.) H.Ohashi & K.Ohashi",accepted,species,Fabaceae,wfo-0001423638,0,NUE
+wfo-0001424432,"Distimake tuberosus (L.) A.R.Simões & Staples",accepted,species,Convolvulaceae,wfo-0001424432,0,NUE
+wfo-0001424422,"Dracaena trifasciata (Prain) Mabb.",accepted,species,Asparagaceae,wfo-0001424422,0,NUE
+wfo-0001424426,"Decalobanthus peltatus (L.) A.R.Simões & Staples",accepted,species,Convolvulaceae,wfo-0001424426,0,NUE
+wfo-1000022080,"Dendrobium niueense Ormerod",accepted,species,Orchidaceae,wfo-1000022080,0,NUE
+wfo-1000026706,"Didymocheton alliaceus (G.Forst.) Mabb.",accepted,species,Meliaceae,wfo-1000026706,0,NUE
+wfo-1200096962,"Dracaena trifasciata subsp. trifasciata ",unplaced,subspecies,,wfo-1200096962,0,NUE
+wfo-4000000060,"Abrus Adans.",accepted,genus,Fabaceae,wfo-4000000060,0,NUE
+wfo-4000000042,"Abildgaardia Vahl",accepted,genus,Cyperaceae,wfo-4000000042,0,NUE
+wfo-4000000069,"Abutilon Mill.",accepted,genus,Malvaceae,wfo-4000000069,0,NUE
+wfo-4000000031,"Abelmoschus Medik.",accepted,genus,Malvaceae,wfo-4000000031,0,NUE
+wfo-1200066291,"Macaranga seemannii var. capillata A.C.Sm.",accepted,variety,Euphorbiaceae,wfo-1200066291,0,NUE
+wfo-4000001466,"Amaranthus L.",accepted,genus,Amaranthaceae,wfo-4000001466,0,NUE
+wfo-4000001363,"Alphitonia Reissek ex Endl.",accepted,genus,Rhamnaceae,wfo-4000001363,0,NUE
+wfo-4000001260,"Allium L.",accepted,genus,Amaryllidaceae,wfo-4000001260,0,NUE
+wfo-4000001158,"Aleurites J.R.Forst. & G.Forst.",accepted,genus,Euphorbiaceae,wfo-4000001158,0,NUE
+wfo-4000001337,"Alocasia (Schott) G.Don",accepted,genus,Araceae,wfo-4000001337,0,NUE
+wfo-4000001444,"Alyxia Banks ex R.Br.",accepted,genus,Apocynaceae,wfo-4000001444,0,NUE
+wfo-4000001292,"Allophylus L.",accepted,genus,Sapindaceae,wfo-4000001292,0,NUE
+wfo-4000002090,"Angelonia Bonpl.",accepted,genus,Plantaginaceae,wfo-4000002090,0,NUE
+wfo-4000002097,"Angiopteris Hoffm.",accepted,genus,Marattiaceae,wfo-4000002097,0,NUE
+wfo-4000001656,"Amorphophallus Blume ex Decne.",accepted,genus,Araceae,wfo-4000001656,0,NUE
+wfo-4000000251,"Achyranthes L.",accepted,genus,Amaranthaceae,wfo-4000000251,0,NUE
+wfo-4000000594,"Adenanthera L.",accepted,genus,Fabaceae,wfo-4000000594,0,NUE
+wfo-4000000472,"Acrostichum L.",accepted,genus,Pteridaceae,wfo-4000000472,0,NUE
+wfo-4000000670,"Adenostemma J.R.Forst. & G.Forst.",accepted,genus,Asteraceae,wfo-4000000670,0,NUE
+wfo-4000000080,"Acalypha L.",accepted,genus,Euphorbiaceae,wfo-4000000080,0,NUE
+wfo-1200034145,"Echinochloa colona subsp. colona ",accepted,subspecies,Poaceae,wfo-1200034145,0,NUE
+wfo-4000000939,"Ageratum L.",accepted,genus,Asteraceae,wfo-4000000939,0,NUE
+wfo-4000000950,"Aglaia Lour.",accepted,genus,Meliaceae,wfo-4000000950,0,NUE
+wfo-0001367489,"Abelmoschus moschatus subsp. moschatus ",accepted,subspecies,Malvaceae,wfo-0001367489,0,NUE
+wfo-0001368482,"Dodonaea viscosa subsp. viscosa ",unplaced,subspecies,,wfo-0001368482,0,NUE
+wfo-0001368006,"Abutilon indicum subsp. indicum ",accepted,subspecies,Malvaceae,wfo-0001368006,0,NUE
+wfo-0001368172,"Hibiscus tiliaceus subsp. tiliaceus ",accepted,subspecies,Malvaceae,wfo-0001368172,0,NUE
+wfo-0001363125,"Capparis spinosa subsp. cordifolia (Lam.) Fici",accepted,subspecies,Capparaceae,wfo-0001363125,0,NUE
+wfo-0001421768,"Heliotropium arboreum (Blanco) Mabb.",accepted,species,Heliotropiaceae,wfo-0001421768,0,NUE
+wfo-0001372506,"Cyperus brevifolius var. brevifolius ",accepted,variety,Cyperaceae,wfo-0001372506,0,NUE
+wfo-0001429156,"Cyperus mindorensis (Steud.) Huygh",accepted,species,Cyperaceae,wfo-0001429156,0,NUE
+wfo-0001447382,"Neustanthus phaseoloides var. phaseoloides ",accepted,variety,Fabaceae,wfo-0001447382,0,NUE
+wfo-0001436186,"Sesuvium portulacastrum subsp. portulacastrum ",accepted,subspecies,Aizoaceae,wfo-0001436186,0,NUE
+wfo-0001434109,"Selenicereus undatus (Haw.) D.R.Hunt",accepted,species,Cactaceae,wfo-0001434109,0,NUE
+wfo-4000002487,"Antigonon Endl.",accepted,genus,Polygonaceae,wfo-4000002487,0,NUE
+wfo-4000002346,"Anredera Juss.",accepted,genus,Basellaceae,wfo-4000002346,0,NUE
+wfo-4000002240,"Annona L.",accepted,genus,Annonaceae,wfo-4000002240,0,NUE
+wfo-4000002538,"Antrophyum Kaulf.",accepted,genus,Pteridaceae,wfo-4000002538,0,NUE
+wfo-4000004584,"Bidens L.",accepted,genus,Asteraceae,wfo-4000004584,0,NUE
+wfo-4000004129,"Barringtonia J.R.Forst. & G.Forst.",accepted,genus,Lecythidaceae,wfo-4000004129,0,NUE
+wfo-4000004097,"Barleria L.",accepted,genus,Acanthaceae,wfo-4000004097,0,NUE
+wfo-4000003794,"Axonopus P.Beauv.",accepted,genus,Poaceae,wfo-4000003794,0,NUE
+wfo-4000003510,"Asystasia Blume",accepted,genus,Acanthaceae,wfo-4000003510,0,NUE
+wfo-4000003843,"Baccaurea Lour.",accepted,genus,Phyllanthaceae,wfo-4000003843,0,NUE
+wfo-4000003342,"Asplenium L.",accepted,genus,Aspleniaceae,wfo-4000003342,0,NUE
+wfo-4000006106,"Callistephus Cass.",accepted,genus,Asteraceae,wfo-4000006106,0,NUE
+wfo-4000005961,"Calanthe R.Br.",accepted,genus,Orchidaceae,wfo-4000005961,0,NUE
+wfo-4000006171,"Calophyllum L.",accepted,genus,Calophyllaceae,wfo-4000006171,0,NUE
+wfo-4000005730,"Bulbophyllum Thouars",accepted,genus,Orchidaceae,wfo-4000005730,0,NUE
+wfo-4000004873,"Boerhavia L.",accepted,genus,Nyctaginaceae,wfo-4000004873,0,NUE
+wfo-4000004619,"Bikkia Reinw. ex Blume",accepted,genus,Rubiaceae,wfo-4000004619,0,NUE
+wfo-4000004668,"Bischofia Blume",accepted,genus,Phyllanthaceae,wfo-4000004668,0,NUE
+wfo-4000003191,"Artocarpus J.R.Forst. & G.Forst.",accepted,genus,Moraceae,wfo-4000003191,0,NUE
+wfo-4000003205,"Arundo L.",accepted,genus,Poaceae,wfo-4000003205,0,NUE
+wfo-4000002974,"Argemone L.",accepted,genus,Papaveraceae,wfo-4000002974,0,NUE
+wfo-4000003280,"Asparagus L.",accepted,genus,Asparagaceae,wfo-4000003280,0,NUE
+wfo-0000510888,"Abelmoschus moschatus Medik.",accepted,species,Malvaceae,wfo-0000510888,0,NUE
+wfo-0000511989,"Abutilon indicum (L.) Sweet",accepted,species,Malvaceae,wfo-0000511989,0,NUE
+wfo-0000508453,"Bulbophyllum hassallii Kores",accepted,species,Orchidaceae,wfo-0000508453,0,NUE
+wfo-0000505360,"Sida rhombifolia L.",accepted,species,Malvaceae,wfo-0000505360,0,NUE
+wfo-0000505242,"Sida samoensis Rechinger",accepted,species,Malvaceae,wfo-0000505242,0,NUE
+wfo-0000516177,"Achyranthes aspera L.",accepted,species,Amaranthaceae,"wfo-0000516177,wfo-0001046217",0,"NUE,NUE"
+wfo-0000473841,"Musa acuminata subsp. acuminata ",accepted,subspecies,Musaceae,wfo-0000473841,0,NUE
+wfo-0000473834,"Musa acuminata Colla",accepted,species,Musaceae,wfo-0000473834,0,NUE
+wfo-0000473246,"Pilea microphylla (L.) Liebm.",accepted,species,Urticaceae,wfo-0000473246,0,NUE
+wfo-0000474656,"Musa × paradisiaca L.",accepted,species,Musaceae,wfo-0000474656,0,NUE
+wfo-0000473691,"Pachygone vitiensis Diels",accepted,species,Menispermaceae,wfo-0000473691,0,NUE
+wfo-0000477842,"Peperomia pallida (G.Forst.) A.Dietr.",accepted,species,Piperaceae,wfo-0000477842,0,NUE
+wfo-0000480223,"Passiflora maliformis L.",accepted,species,Passifloraceae,wfo-0000480223,0,NUE
+wfo-0000464211,"Russelia equisetiformis Schltdl. & Cham.",accepted,species,Plantaginaceae,wfo-0000464211,0,NUE
+wfo-0000471438,"Pometia pinnata J.R.Forst. & G.Forst.",accepted,species,Sapindaceae,wfo-0000471438,0,NUE
+wfo-0000555197,"Asystasia gangetica (L.) T.Anderson",accepted,species,Acanthaceae,wfo-0000555197,0,NUE
+wfo-0000560242,"Barleria cristata L.",accepted,species,Acanthaceae,wfo-0000560242,0,NUE
+wfo-0000550425,"Artocarpus altilis (Parkinson) Fosberg",accepted,species,Moraceae,wfo-0000550425,0,NUE
+wfo-0000567916,"Boerhavia diffusa L.",accepted,species,Nyctaginaceae,wfo-0000567916,0,NUE
+wfo-0000567798,"Tacca leontopetaloides (L.) Kuntze",accepted,species,Dioscoreaceae,wfo-0000567798,0,NUE
+wfo-0000593550,"Celtis harperi Horne ex Baker",accepted,species,Cannabaceae,wfo-0000593550,0,NUE
+wfo-0000594096,"Centella asiatica (L.) Urb.",accepted,species,Apiaceae,wfo-0000594096,0,NUE
+wfo-0000592594,"Ceiba pentandra (L.) Gaertn.",accepted,species,Malvaceae,wfo-0000592594,0,NUE
+wfo-0000583534,"Canarium harveyi Seem.",accepted,species,Burseraceae,wfo-0000583534,0,NUE
+wfo-0000590331,"Tradescantia zebrina Heynh. ex Bosse",accepted,species,Commelinaceae,wfo-0000590331,0,NUE
+wfo-0000590362,"Tradescantia zebrina var. zebrina ",accepted,variety,Commelinaceae,wfo-0000590362,0,NUE
+wfo-0000589782,"Cassytha filiformis L.",accepted,species,Lauraceae,wfo-0000589782,0,NUE
+wfo-0000589684,"Tradescantia spathacea Sw.",accepted,species,Commelinaceae,wfo-0000589684,0,NUE
+wfo-0000590663,"Casuarina equisetifolia L.",accepted,species,Casuarinaceae,wfo-0000590663,0,NUE
+wfo-0000588009,"Carica papaya L.",accepted,species,Caricaceae,wfo-0000588009,0,NUE
+wfo-0000587875,"Cardiospermum halicacabum L.",accepted,species,Sapindaceae,wfo-0000587875,0,NUE
+wfo-0000581246,"Calophyllum neoebudicum Guillaumin",accepted,species,Calophyllaceae,wfo-0000581246,0,NUE
+wfo-0000581393,"Calophyllum vitiense Turrill",accepted,species,Calophyllaceae,wfo-0000581393,0,NUE
+wfo-0000581184,"Calophyllum inophyllum L.",accepted,species,Calophyllaceae,wfo-0000581184,0,NUE
+wfo-0000497395,"Scaevola paulayi Fosberg",accepted,species,Goodeniaceae,wfo-0000497395,0,NUE
+wfo-0000496936,"Sida acuta Burm.f.",accepted,species,Malvaceae,wfo-0000496936,0,NUE
+wfo-0000492937,"Santalum yasi Seem.",accepted,species,Santalaceae,wfo-0000492937,0,NUE
+wfo-0000491584,"Sterculia fanaiho Setch.",accepted,species,Malvaceae,wfo-0000491584,0,NUE
+wfo-0000489369,"Portulaca samoensis Poelln.",accepted,species,Portulacaceae,wfo-0000489369,0,NUE
+wfo-0000486456,"Piper methysticum G.Forst.",accepted,species,Piperaceae,wfo-0000486456,0,NUE
+wfo-0000486603,"Plantago lanceolata L.",accepted,species,Plantaginaceae,wfo-0000486603,0,NUE
+wfo-0000486544,"Plantago major L.",accepted,species,Plantaginaceae,wfo-0000486544,0,NUE
+wfo-0000484425,"Portulaca oleracea L.",accepted,species,Portulacaceae,"wfo-0000484425,wfo-0001105260",0,"NUE,NUE"
+wfo-0000487470,"Pittosporum brackenridgei A.Gray",accepted,species,Pittosporaceae,wfo-0000487470,0,NUE
+wfo-0000488566,"Bulbophyllum distichobulbum P.J.Cribb",accepted,species,Orchidaceae,wfo-0000488566,0,NUE
+wfo-0000482235,"Pinus caribaea Morelet",accepted,species,Pinaceae,wfo-0000482235,0,NUE
+wfo-0000527332,"Alphitonia zizyphoides (Biehler) A.Gray",accepted,species,Rhamnaceae,wfo-0000527332,0,NUE
+wfo-0000526911,"Allophylus timorensis Blume",accepted,species,Sapindaceae,wfo-0000526911,0,NUE
+wfo-0000540064,"Bulbophyllum longiscapum Rolfe",accepted,species,Orchidaceae,wfo-0000540064,0,NUE
+wfo-0000538920,"Antigonon leptopus Hook. & Arn.",accepted,species,Polygonaceae,wfo-0000538920,0,NUE
+wfo-0000547034,"Argemone mexicana L.",accepted,species,Papaveraceae,wfo-0000547034,0,NUE
+wfo-0000524337,"Aglaia saltatorum A.C.Sm.",accepted,species,Meliaceae,wfo-0000524337,0,NUE
+wfo-0000530552,"Amaranthus viridis L.",accepted,species,Amaranthaceae,wfo-0000530552,0,NUE
+wfo-0000536474,"Angelonia angustifolia Benth.",accepted,species,Plantaginaceae,wfo-0000536474,0,NUE
+wfo-0000537848,"Annona muricata L.",accepted,species,Annonaceae,wfo-0000537848,0,NUE
+wfo-0000611671,"Cleome viscosa L.",accepted,species,Cleomaceae,wfo-0000611671,0,NUE
+wfo-0000607858,"Citrullus lanatus (Thunb.) Matsum. & Nakai",accepted,species,Cucurbitaceae,wfo-0000607858,0,NUE
+wfo-0000164084,"Leucaena leucocephala (Lam.) de Wit",accepted,species,Fabaceae,wfo-0000164084,0,NUE
+wfo-0000164430,"Senna occidentalis (L.) Link",accepted,species,Fabaceae,wfo-0000164430,0,NUE
+wfo-0000158961,"Asplenium schizotrichum Copel.",accepted,species,Aspleniaceae,wfo-0000158961,0,NUE
+wfo-0000157610,"Operculina polynesica Staples",accepted,species,Convolvulaceae,wfo-0000157610,0,NUE
+wfo-0000165372,"Mimosa pudica L.",accepted,species,Fabaceae,wfo-0000165372,0,NUE
+wfo-0000173869,"Adenanthera pavonina L.",accepted,species,Fabaceae,wfo-0000173869,0,NUE
+wfo-0000174023,"Canavalia sericea A.Gray",accepted,species,Fabaceae,wfo-0000174023,0,NUE
+wfo-0000029724,"Capparis spinosa L.",accepted,species,Capparaceae,wfo-0000029724,0,NUE
+wfo-0000049148,"Leontodon saxatilis var. saxatilis Lam.",accepted,variety,Asteraceae,wfo-0000049148,0,NUE
+wfo-0000047628,"Wollastonia biflora DC.",accepted,species,Asteraceae,wfo-0000047628,0,NUE
+wfo-0000051035,"Cyanthillium cinereum (L.) H.Rob.",accepted,species,Asteraceae,wfo-0000051035,0,NUE
+wfo-0000034482,"Symphyotrichum laeve (L.) Á.Löve & D.Löve",accepted,species,Asteraceae,wfo-0000034482,0,NUE
+wfo-0000030713,"Cosmos sulphureus Cav.",accepted,species,Asteraceae,wfo-0000030713,0,NUE
+wfo-0000043980,"Leontodon saxatilis Lam.",accepted,species,Asteraceae,wfo-0000043980,0,NUE
+wfo-0000017704,"Emilia sonchifolia (L.) DC.",accepted,species,Asteraceae,wfo-0000017704,0,NUE
+wfo-0000018279,"Tithonia diversifolia (Hemsl.) A.Gray",accepted,species,Asteraceae,wfo-0000018279,0,NUE
+wfo-0000015917,"Erigeron canadensis L.",accepted,species,Asteraceae,wfo-0000015917,0,NUE
+wfo-0000014938,"Ageratum conyzoides L.",accepted,species,Asteraceae,wfo-0000014938,0,NUE
+wfo-0000069236,"Sonchus oleraceus L.",accepted,species,Asteraceae,wfo-0000069236,0,NUE
+wfo-0000062531,"Mikania micrantha Kunth",accepted,species,Asteraceae,wfo-0000062531,0,NUE
+wfo-0000082627,"Tagetes erecta L.",accepted,species,Asteraceae,wfo-0000082627,0,NUE
+wfo-0000185101,"Pueraria montana (Lour.) Merr.",accepted,species,Fabaceae,wfo-0000185101,0,NUE
+wfo-0000184175,"Desmodium incanum (Sw.) DC.",accepted,species,Fabaceae,wfo-0000184175,0,NUE
+wfo-0000185021,"Erythrina subumbrans (Hassk.) Merr.",accepted,species,Fabaceae,wfo-0000185021,0,NUE
+wfo-0000184221,"Vigna marina (Burm.) Merr.",accepted,species,Fabaceae,wfo-0000184221,0,NUE
+wfo-0000182437,"Mucuna gigantea (Willd.) DC.",accepted,species,Fabaceae,wfo-0000182437,0,NUE
+wfo-0000183176,"Neustanthus phaseoloides (Roxb.) Benth.",accepted,species,Fabaceae,wfo-0000183176,0,NUE
+wfo-0000178134,"Guilandina major (Medik.) Small",accepted,species,Fabaceae,wfo-0000178134,0,NUE
+wfo-0000178702,"Abrus precatorius L.",accepted,species,Fabaceae,wfo-0000178702,0,NUE
+wfo-0000185567,"Uraria lagopodioides (L.) DC.",accepted,species,Fabaceae,wfo-0000185567,0,NUE
+wfo-0000186780,"Rhynchosia minima (L.) DC.",accepted,species,Fabaceae,wfo-0000186780,0,NUE
+wfo-0000179155,"Centrosema pubescens Benth.",accepted,species,Fabaceae,wfo-0000179155,0,NUE
+wfo-0000181603,"Lablab purpureus (L.) Sweet",accepted,species,Fabaceae,wfo-0000181603,0,NUE
+wfo-0000181193,"Erythrina variegata L.",accepted,species,Fabaceae,wfo-0000181193,0,NUE
+wfo-0000179753,"Leucaena leucocephala subsp. leucocephala ",accepted,subspecies,Fabaceae,wfo-0000179753,0,NUE
+wfo-0000181730,"Macroptilium lathyroides (L.) Urb.",accepted,species,Fabaceae,wfo-0000181730,0,NUE
+wfo-0000181473,"Glycine tabacina (Labill.) Benth.",accepted,species,Fabaceae,wfo-0000181473,0,NUE
+wfo-0000180038,"Mimosa pudica var. pudica ",accepted,variety,Fabaceae,wfo-0000180038,0,NUE
+wfo-0000181643,"Lablab purpureus subsp. purpureus ",accepted,subspecies,Fabaceae,wfo-0000181643,0,NUE
+wfo-0000133716,"Crassocephalum crepidioides S.Moore",accepted,species,Asteraceae,wfo-0000133716,0,NUE
+wfo-0000128816,"Lactuca sativa L.",accepted,species,Asteraceae,wfo-0000128816,0,NUE
+wfo-0000114531,"Zinnia elegans Jacq.",accepted,species,Asteraceae,wfo-0000114531,0,NUE
+wfo-0000115943,"Bidens pilosa L.",accepted,species,Asteraceae,wfo-0000115943,0,NUE
+wfo-0000116726,"Helianthus argophyllus Torr. & A.Gray",accepted,species,Asteraceae,wfo-0000116726,0,NUE
+wfo-0000089902,"Adenostemma viscosum J.R.Forst. & G.Forst.",accepted,species,Asteraceae,wfo-0000089902,0,NUE
+wfo-0000089868,"Cyanthillium cinereum var. cinereum ",accepted,variety,Asteraceae,wfo-0000089868,0,NUE
+wfo-0000108811,"Eclipta prostrata (L.) L.",accepted,species,Asteraceae,wfo-0000108811,0,NUE
+wfo-0000100650,"Wollastonia biflora var. biflora ",accepted,variety,Asteraceae,wfo-0000100650,0,NUE
+wfo-0000098478,"Emilia sonchifolia var. sonchifolia ",accepted,variety,Asteraceae,wfo-0000098478,0,NUE
+wfo-0000113352,"Callistephus chinensis Nees",accepted,species,Asteraceae,wfo-0000113352,0,NUE
+wfo-0000427365,"Waltheria indica L.",accepted,species,Malvaceae,wfo-0000427365,0,NUE
+wfo-0000428247,"Ximenia americana L.",accepted,species,Olacaceae,wfo-0000428247,0,NUE
+wfo-0000424767,"Flagellaria gigantea Hook.f.",accepted,species,Flagellariaceae,wfo-0000424767,0,NUE
+wfo-0000435462,"Spondias dulcis G.Forst.",accepted,species,Anacardiaceae,wfo-0000435462,0,NUE
+wfo-0000432992,"Sesuvium portulacastrum (L.) L.",accepted,species,Aizoaceae,wfo-0000432992,0,NUE
+wfo-0000332143,"Verbena officinalis L.",accepted,species,Verbenaceae,wfo-0000332143,0,NUE
+wfo-0000331695,"Verbena bonariensis L.",accepted,species,Verbenaceae,wfo-0000331695,0,NUE
+wfo-0000331533,"Vanilla planifolia Andrews",accepted,species,Orchidaceae,wfo-0000331533,0,NUE
+wfo-0000333512,"Vitex trifolia subsp. trifolia ",accepted,subspecies,Lamiaceae,wfo-0000333512,0,NUE
+wfo-0000333504,"Vitex trifolia L.",accepted,species,Lamiaceae,wfo-0000333504,0,NUE
+wfo-0000332150,"Verbena officinalis var. officinalis ",accepted,variety,Verbenaceae,wfo-0000332150,0,NUE
+wfo-0000333685,"Volkameria inermis L.",accepted,species,Lamiaceae,wfo-0000333685,0,NUE
+wfo-0000332969,"Vitex bicolor Willd.",accepted,species,Lamiaceae,wfo-0000332969,0,NUE
+wfo-0000336880,"Abildgaardia ovata (Burm.f.) Kral",accepted,species,Cyperaceae,wfo-0000336880,0,NUE
+wfo-0000334780,"Xanthosoma sagittifolium (L.) Schott",accepted,species,Araceae,wfo-0000334780,0,NUE
+wfo-0000335377,"Zeuxine samoensis Schltr.",accepted,species,Orchidaceae,wfo-0000335377,0,NUE
+wfo-0000342237,"Bischofia javanica Blume",accepted,species,Phyllanthaceae,wfo-0000342237,0,NUE
+wfo-0000341636,"Bikkia tetrandra (L.f.) A.Rich.",accepted,species,Rubiaceae,wfo-0000341636,0,NUE
+wfo-0000326506,"Trachoma papuanum (Schltr.) M.A.Clem., J.J.Wood & D.L.Jones",accepted,species,Orchidaceae,wfo-0000326506,0,NUE
+wfo-0000448107,"Myoporum nieuanum H.St.John",accepted,species,Scrophulariaceae,wfo-0000448107,0,NUE
+wfo-0000448428,"Mirabilis jalapa L.",accepted,species,Nyctaginaceae,wfo-0000448428,0,NUE
+wfo-0000449486,"Malvastrum coromandelianum (L.) Garcke",accepted,species,Malvaceae,wfo-0000449486,0,NUE
+wfo-0000457668,"Triumfetta rhomboidea Jacq.",accepted,species,Malvaceae,wfo-0000457668,0,NUE
+wfo-0000455933,"Thespesia populnea Sol. ex Corrêa",accepted,species,Malvaceae,wfo-0000455933,0,NUE
+wfo-0000457758,"Trema orientale (L.) Blume",accepted,species,Cannabaceae,wfo-0000457758,0,NUE
+wfo-0000457782,"Trema cannabina Lour.",accepted,species,Cannabaceae,wfo-0000457782,0,NUE
+wfo-0000452895,"Melicope retusa (A.Gray) T.G.Hartley",accepted,species,Rutaceae,wfo-0000452895,0,NUE
+wfo-0000452910,"Micromelum minutum (G.Forst.) Wight & Arn.",accepted,species,Rutaceae,wfo-0000452910,0,NUE
+wfo-0000419861,"Fimbristylis cymosa subsp. cymosa ",accepted,subspecies,Cyperaceae,wfo-0000419861,0,NUE
+wfo-0000419912,"Fimbristylis cymosa subsp. umbellatocapitata (Hillebr.) T.Koyama",accepted,subspecies,Cyperaceae,wfo-0000419912,0,NUE
+wfo-0000419850,"Fimbristylis cymosa R.Br.",accepted,species,Cyperaceae,wfo-0000419850,0,NUE
+wfo-0000406800,"Terminalia catappa L.",accepted,species,Combretaceae,wfo-0000406800,0,NUE
+wfo-0000417231,"Urena lobata L.",accepted,species,Malvaceae,wfo-0000417231,0,NUE
+wfo-0000409985,"Thunbergia fragrans Roxb.",accepted,species,Acanthaceae,wfo-0000409985,0,NUE
+wfo-0000408573,"Terminalia richii A.Gray",accepted,species,Combretaceae,wfo-0000408573,0,NUE
+wfo-0000371248,"Mangifera indica L.",accepted,species,Anacardiaceae,wfo-0000371248,0,NUE
+wfo-0000375604,"Cyperus javanicus Houtt.",accepted,species,Cyperaceae,wfo-0000375604,0,NUE
+wfo-0000365788,"Litsea magnifolia Gillespie",accepted,species,Lauraceae,wfo-0000365788,0,NUE
+wfo-0000381487,"Cyperus rotundus L.",accepted,species,Cyperaceae,wfo-0000381487,0,NUE
+wfo-0000382282,"Cyperus seemannianus Boeckeler",accepted,species,Cyperaceae,wfo-0000382282,0,NUE
+wfo-0000376916,"Momordica charantia L.",accepted,species,Cucurbitaceae,wfo-0000376916,0,NUE
+wfo-0000369779,"Cyperus compressus L.",accepted,species,Cyperaceae,wfo-0000369779,0,NUE
+wfo-0000368885,"Cyperus brevifolius (Rottb.) Hassk.",accepted,species,Cyperaceae,wfo-0000368885,0,NUE
+wfo-0000370984,"Cyperus cyperoides (L.) Kuntze",accepted,species,Cyperaceae,wfo-0000370984,0,NUE
+wfo-0000403148,"Rhus taitensis Guill.",accepted,species,Anacardiaceae,wfo-0000403148,0,NUE
+wfo-0000389411,"Dioscorea bulbifera L.",accepted,species,Dioscoreaceae,wfo-0000389411,0,NUE
+wfo-0000390601,"Dioscorea esculenta (Lour.) Burkill",accepted,species,Dioscoreaceae,wfo-0000390601,0,NUE
+wfo-0000388864,"Dioscorea alata L.",accepted,species,Dioscoreaceae,wfo-0000388864,0,NUE
+wfo-0000387203,"Oxalis corniculata L.",accepted,species,Oxalidaceae,wfo-0000387203,0,NUE
+wfo-0000393431,"Dioscorea pentaphylla L.",accepted,species,Dioscoreaceae,wfo-0000393431,0,NUE
+wfo-0000358648,"Commelina diffusa Burm.f.",accepted,species,Commelinaceae,wfo-0000358648,0,NUE
+wfo-0000358666,"Commelina diffusa subsp. diffusa Burm. f.",accepted,subspecies,Commelinaceae,wfo-0000358666,0,NUE
+wfo-0000357656,"Kalanchoe pinnata (Lam.) Pers.",accepted,species,Crassulaceae,wfo-0000357656,0,NUE
+wfo-0000358253,"Lepidium didymum L.",accepted,species,Brassicaceae,wfo-0000358253,0,NUE
+wfo-0000360833,"Lepidium virginicum L.",accepted,species,Brassicaceae,"wfo-0000360833,wfo-0001217319",0,"NUE,NUE"
+wfo-4000041195,"Zephyranthes Herb.",accepted,genus,Amaryllidaceae,wfo-4000041195,0,NUE
+wfo-4000040803,"Wollastonia DC. ex Decne.",accepted,genus,Asteraceae,wfo-4000040803,0,NUE
+wfo-4000041167,"Zea L.",accepted,genus,Poaceae,wfo-4000041167,0,NUE
+wfo-4000041233,"Zinnia L.",accepted,genus,Asteraceae,wfo-4000041233,0,NUE
+wfo-4000041044,"Xylosma G.Forst.",accepted,genus,Salicaceae,wfo-4000041044,0,NUE
+wfo-4000040981,"Ximenia Plum. ex L.",accepted,genus,Olacaceae,wfo-4000040981,0,NUE
+wfo-4000041171,"Zehneria Endl.",accepted,genus,Cucurbitaceae,wfo-4000041171,0,NUE
+wfo-4000040897,"Xanthosoma Schott",accepted,genus,Araceae,wfo-4000040897,0,NUE
+wfo-4000041232,"Zingiber Mill.",accepted,genus,Zingiberaceae,wfo-4000041232,0,NUE
+wfo-4000041206,"Zeuxine Lindl.",accepted,genus,Orchidaceae,wfo-4000041206,0,NUE
+wfo-4000040261,"Vigna Savi",accepted,genus,Fabaceae,wfo-4000040261,0,NUE
+wfo-4000040418,"Volkameria L.",accepted,genus,Lamiaceae,wfo-4000040418,0,NUE
+wfo-4000040707,"Wikstroemia Endl.",accepted,genus,Thymelaeaceae,wfo-4000040707,0,NUE
+wfo-4000040364,"Vitex L.",accepted,genus,Lamiaceae,wfo-4000040364,0,NUE
+wfo-4000040514,"Waltheria L.",accepted,genus,Malvaceae,wfo-4000040514,0,NUE
+wfo-4000039798,"Uraria Desv.",accepted,genus,Fabaceae,wfo-4000039798,0,NUE
+wfo-4000039935,"Vaginularia Fée",accepted,genus,Pteridaceae,wfo-4000039935,0,NUE
+wfo-4000040017,"Vanilla Plum. ex Mill.",accepted,genus,Orchidaceae,wfo-4000040017,0,NUE
+wfo-4000040140,"Verbena L.",accepted,genus,Verbenaceae,wfo-4000040140,0,NUE
+wfo-4000039845,"Urochloa P.Beauv.",accepted,genus,Poaceae,wfo-4000039845,0,NUE
+wfo-4000039823,"Urena L.",accepted,genus,Malvaceae,wfo-4000039823,0,NUE
+wfo-4000049061,"Glycine Willd.",accepted,genus,Fabaceae,wfo-4000049061,0,NUE
+wfo-4000008234,"Chrysopogon Trin.",accepted,genus,Poaceae,wfo-4000008234,0,NUE
+wfo-4000008411,"Citrus L.",accepted,genus,Rutaceae,wfo-4000008411,0,NUE
+wfo-4000008410,"Citrullus Schrad.",accepted,genus,Cucurbitaceae,wfo-4000008410,0,NUE
+wfo-4000009266,"Cordia L.",accepted,genus,Cordiaceae,wfo-4000009266,0,NUE
+wfo-4000009041,"Commelina Plum. ex L.",accepted,genus,Commelinaceae,wfo-4000009041,0,NUE
+wfo-4000009284,"Cordyline Comm. ex R.Br.",accepted,genus,Asparagaceae,wfo-4000009284,0,NUE
+wfo-4000009452,"Cosmos Cav.",accepted,genus,Asteraceae,wfo-4000009452,0,NUE
+wfo-4000008962,"Colocasia Schott",accepted,genus,Araceae,wfo-4000008962,0,NUE
+wfo-4000008593,"Clerodendrum L.",accepted,genus,Lamiaceae,wfo-4000008593,0,NUE
+wfo-4000008985,"Colubrina Rich. ex Brongn.",accepted,genus,Rhamnaceae,wfo-4000008985,0,NUE
+wfo-4000008759,"Cocos L.",accepted,genus,Arecaceae,wfo-4000008759,0,NUE
+wfo-4000008914,"Coleus Lour.",accepted,genus,Lamiaceae,wfo-4000008914,0,NUE
+wfo-4000008874,"Coix L.",accepted,genus,Poaceae,wfo-4000008874,0,NUE
+wfo-4000008580,"Cleome L.",accepted,genus,Cleomaceae,wfo-4000008580,0,NUE
+wfo-4000008768,"Codiaeum A.Juss.",accepted,genus,Euphorbiaceae,wfo-4000008768,0,NUE
+wfo-4000009787,"Crotalaria L.",accepted,genus,Fabaceae,wfo-4000009787,0,NUE
+wfo-4000009668,"Crepidium Blume",accepted,genus,Orchidaceae,wfo-4000009668,0,NUE
+wfo-4000009873,"Cryptocarya R.Br.",accepted,genus,Lauraceae,wfo-4000009873,0,NUE
+wfo-4000009584,"Crassocephalum Moench",accepted,genus,Asteraceae,wfo-4000009584,0,NUE
+wfo-4000007910,"Chionanthus Royen",accepted,genus,Oleaceae,wfo-4000007910,0,NUE
+wfo-4000007992,"Chloris Sw.",accepted,genus,Poaceae,wfo-4000007992,0,NUE
+wfo-4000007584,"Chamaecrista (L.) Moench",accepted,genus,Fabaceae,wfo-4000007584,0,NUE
+wfo-4000006519,"Canavalia DC.",accepted,genus,Fabaceae,wfo-4000006519,0,NUE
+wfo-4000006516,"Canarium L.",accepted,genus,Burseraceae,wfo-4000006516,0,NUE
+wfo-4000006691,"Cardiospermum L.",accepted,genus,Sapindaceae,wfo-4000006691,0,NUE
+wfo-4000006606,"Capparis Tourn. ex L.",accepted,genus,Capparaceae,wfo-4000006606,0,NUE
+wfo-4000006717,"Carica L.",accepted,genus,Caricaceae,wfo-4000006717,0,NUE
+wfo-4000006624,"Capsicum L.",accepted,genus,Solanaceae,wfo-4000006624,0,NUE
+wfo-4000007152,"Cenchrus L.",accepted,genus,Poaceae,wfo-4000007152,0,NUE
+wfo-4000006992,"Catharanthus G.Don",accepted,genus,Apocynaceae,wfo-4000006992,0,NUE
+wfo-4000007214,"Centrosema (DC.) Benth.",accepted,genus,Fabaceae,wfo-4000007214,0,NUE
+wfo-4000007143,"Celtis L.",accepted,genus,Cannabaceae,wfo-4000007143,0,NUE
+wfo-4000006952,"Casuarina L.",accepted,genus,Casuarinaceae,wfo-4000006952,0,NUE
+wfo-4000007174,"Centella L.",accepted,genus,Apiaceae,wfo-4000007174,0,NUE
+wfo-4000006922,"Cassytha Osbeck",accepted,genus,Lauraceae,wfo-4000006922,0,NUE
+wfo-4000007120,"Ceiba Mill.",accepted,genus,Malvaceae,wfo-4000007120,0,NUE
+wfo-4000007184,"Centotheca Desv.",accepted,genus,Poaceae,wfo-4000007184,0,NUE
+wfo-4000013109,"Elaeocarpus Burm. ex L.",accepted,genus,Elaeocarpaceae,wfo-4000013109,0,NUE
+wfo-4000013187,"Eleusine Gaertn.",accepted,genus,Poaceae,wfo-4000013187,0,NUE
+wfo-4000012916,"Echinochloa P.Beauv.",accepted,genus,Poaceae,wfo-4000012916,0,NUE
+wfo-4000012983,"Eclipta L.",accepted,genus,Asteraceae,wfo-4000012983,0,NUE
+wfo-4000013312,"Emilia Cass.",accepted,genus,Asteraceae,wfo-4000013312,0,NUE
+wfo-4000013152,"Elattostachys (Blume) Radlk.",accepted,genus,Sapindaceae,wfo-4000013152,0,NUE
+wfo-4000011091,"Dendrolobium (Wight & Arn.) Benth.",accepted,genus,Fabaceae,wfo-4000011091,0,NUE
+wfo-4000011060,"Dendrobium Sw.",accepted,genus,Orchidaceae,wfo-4000011060,0,NUE
+wfo-4000011403,"Dichanthium P.Willemet",accepted,genus,Poaceae,wfo-4000011403,0,NUE
+wfo-4000011206,"Desmodium Desv.",accepted,genus,Fabaceae,wfo-4000011206,0,NUE
+wfo-4000011071,"Dendrocnide Miq.",accepted,genus,Urticaceae,wfo-4000011071,0,NUE
+wfo-4000011178,"Derris Lour.",accepted,genus,Fabaceae,wfo-4000011178,0,NUE
+wfo-4000013785,"Erigeron L.",accepted,genus,Asteraceae,wfo-4000013785,0,NUE
+wfo-4000013668,"Eragrostis Wolf",accepted,genus,Poaceae,wfo-4000013668,0,NUE
+wfo-4000011700,"Digitaria Haller",accepted,genus,Poaceae,wfo-4000011700,0,NUE
+wfo-4000011843,"Dioscorea Plum. ex L.",accepted,genus,Dioscoreaceae,wfo-4000011843,0,NUE
+wfo-4000011857,"Diospyros L.",accepted,genus,Ebenaceae,wfo-4000011857,0,NUE
+wfo-4000011656,"Didymoplexis Griff.",accepted,genus,Orchidaceae,wfo-4000011656,0,NUE
+wfo-4000011626,"Didymocheton Blume",accepted,genus,Meliaceae,wfo-4000011626,0,NUE
+wfo-4000011939,"Diplazium Sw.",accepted,genus,Athyriaceae,wfo-4000011939,0,NUE
+wfo-4000012243,"Distimake Raf.",accepted,genus,Convolvulaceae,wfo-4000012243,0,NUE
+wfo-4000012499,"Dracaena Vand.",accepted,genus,Asparagaceae,wfo-4000012499,0,NUE
+wfo-4000012669,"Drypetes Vahl",accepted,genus,Putranjivaceae,wfo-4000012669,0,NUE
+wfo-4000012332,"Dodonaea Mill.",accepted,genus,Sapindaceae,wfo-4000012332,0,NUE
+wfo-4000010113,"Cuscuta L.",accepted,genus,Convolvulaceae,wfo-4000010113,0,NUE
+wfo-4000010173,"Cyanthillium Blume",accepted,genus,Asteraceae,wfo-4000010173,0,NUE
+wfo-4000010007,"Cucumis L.",accepted,genus,Cucurbitaceae,wfo-4000010007,0,NUE
+wfo-4000010411,"Cynodon Rich.",accepted,genus,Poaceae,wfo-4000010411,0,NUE
+wfo-4000010286,"Cyclospermum Lag.",accepted,genus,Apiaceae,wfo-4000010286,0,NUE
+wfo-4000010229,"Cycas L.",accepted,genus,Cycadaceae,wfo-4000010229,0,NUE
+wfo-4000010376,"Cymbopogon Spreng.",accepted,genus,Poaceae,wfo-4000010376,0,NUE
+wfo-4000010866,"Davallia Sm.",accepted,genus,Davalliaceae,wfo-4000010866,0,NUE
+wfo-4000010916,"Decalobanthus Ooststr.",accepted,genus,Convolvulaceae,wfo-4000010916,0,NUE
+wfo-4000010501,"Cyrtandra J.R.Forst. & G.Forst.",accepted,genus,Gesneriaceae,wfo-4000010501,0,NUE
+wfo-4000010449,"Cyperus L.",accepted,genus,Cyperaceae,wfo-4000010449,0,NUE
+wfo-4000010523,"Cyrtococcum Stapf",accepted,genus,Poaceae,wfo-4000010523,0,NUE
+wfo-4000010849,"Datura L.",accepted,genus,Solanaceae,wfo-4000010849,0,NUE
+wfo-4000024850,"Morinda L.",accepted,genus,Rubiaceae,wfo-4000024850,0,NUE
+wfo-4000024368,"Mirabilis L.",accepted,genus,Nyctaginaceae,wfo-4000024368,0,NUE
+wfo-4000024602,"Momordica L.",accepted,genus,Cucurbitaceae,wfo-4000024602,0,NUE
+wfo-4000024328,"Mimosa L.",accepted,genus,Fabaceae,wfo-4000024328,0,NUE
+wfo-4000024389,"Miscanthus Andersson",accepted,genus,Poaceae,wfo-4000024389,0,NUE
+wfo-4000023517,"Megathyrsus (Pilg.) B.K.Simon & S.W.L.Jacobs",accepted,genus,Poaceae,wfo-4000023517,0,NUE
+wfo-4000023636,"Melicope J.R.Forst. & G.Forst.",accepted,genus,Rutaceae,wfo-4000023636,0,NUE
+wfo-4000022985,"Malvastrum A.Gray",accepted,genus,Malvaceae,wfo-4000022985,0,NUE
+wfo-4000022602,"Macaranga Thouars",accepted,genus,Euphorbiaceae,wfo-4000022602,0,NUE
+wfo-4000023026,"Mangifera L.",accepted,genus,Anacardiaceae,wfo-4000023026,0,NUE
+wfo-4000022762,"Macroptilium (Benth.) Urb.",accepted,genus,Fabaceae,wfo-4000022762,0,NUE
+wfo-4000023040,"Manihot Mill.",accepted,genus,Euphorbiaceae,wfo-4000023040,0,NUE
+wfo-4000023650,"Melinis P.Beauv.",accepted,genus,Poaceae,wfo-4000023650,0,NUE
+wfo-4000024152,"Micromelum Blume",accepted,genus,Rutaceae,wfo-4000024152,0,NUE
+wfo-4000024282,"Mikania Willd.",accepted,genus,Asteraceae,wfo-4000024282,0,NUE
+wfo-4000026051,"Neustanthus Benth.",accepted,genus,Fabaceae,wfo-4000026051,0,NUE
+wfo-4000025965,"Nervilia Comm. ex Gaudich.",accepted,genus,Orchidaceae,wfo-4000025965,0,NUE
+wfo-4000025936,"Nephrolepis Schott",accepted,genus,Nephrolepidaceae,wfo-4000025936,0,NUE
+wfo-4000026097,"Nicotiana L.",accepted,genus,Solanaceae,wfo-4000026097,0,NUE
+wfo-4000025086,"Myoporum Banks & Sol. ex G.Forst.",accepted,genus,Scrophulariaceae,wfo-4000025086,0,NUE
+wfo-4000024941,"Mucuna Adans.",accepted,genus,Fabaceae,wfo-4000024941,0,NUE
+wfo-4000025011,"Musa L.",accepted,genus,Musaceae,wfo-4000025011,0,NUE
+wfo-4000026511,"Ocimum L.",accepted,genus,Lamiaceae,wfo-4000026511,0,NUE
+wfo-4000026919,"Operculina Silva Manso",accepted,genus,Convolvulaceae,wfo-4000026919,0,NUE
+wfo-4000026497,"Ochrosia Juss.",accepted,genus,Apocynaceae,wfo-4000026497,0,NUE
+wfo-4000026446,"Oberonia Lindl.",accepted,genus,Orchidaceae,wfo-4000026446,0,NUE
+wfo-4000026939,"Ophioglossum L.",accepted,genus,Ophioglossaceae,wfo-4000026939,0,NUE
+wfo-4000034390,"Schizaea Sm.",accepted,genus,Schizaeaceae,wfo-4000034390,0,NUE
+wfo-4000034222,"Scaevola L.",accepted,genus,Goodeniaceae,wfo-4000034222,0,NUE
+wfo-4000033961,"Santalum L.",accepted,genus,Santalaceae,wfo-4000033961,0,NUE
+wfo-4000033888,"Salvia L.",accepted,genus,Lamiaceae,wfo-4000033888,0,NUE
+wfo-4000033729,"Saccharum L.",accepted,genus,Poaceae,wfo-4000033729,0,NUE
+wfo-4000033654,"Russelia Jacq.",accepted,genus,Plantaginaceae,wfo-4000033654,0,NUE
+wfo-4000033545,"Rourea Aubl.",accepted,genus,Connaraceae,wfo-4000033545,0,NUE
+wfo-4000031808,"Psilotum Sw.",accepted,genus,Psilotaceae,wfo-4000031808,0,NUE
+wfo-4000031363,"Pseudelephantopus Rohr",accepted,genus,Asteraceae,wfo-4000031363,0,NUE
+wfo-4000031372,"Pseuderanthemum Radlk.",accepted,genus,Acanthaceae,wfo-4000031372,0,NUE
+wfo-4000031909,"Pteris L.",accepted,genus,Pteridaceae,wfo-4000031909,0,NUE
+wfo-4000031762,"Psidium L.",accepted,genus,Myrtaceae,wfo-4000031762,0,NUE
+wfo-4000031840,"Psychotria L.",accepted,genus,Rubiaceae,wfo-4000031840,0,NUE
+wfo-4000035197,"Sesuvium L.",accepted,genus,Aizoaceae,wfo-4000035197,0,NUE
+wfo-4000035076,"Senna Mill.",accepted,genus,Fabaceae,wfo-4000035076,0,NUE
+wfo-4000035304,"Sida L.",accepted,genus,Malvaceae,wfo-4000035304,0,NUE
+wfo-4000033254,"Ricinus L.",accepted,genus,Euphorbiaceae,wfo-4000033254,0,NUE
+wfo-4000033095,"Rhus L.",accepted,genus,Anacardiaceae,wfo-4000033095,0,NUE
+wfo-4000033144,"Rhynchosia Lour.",accepted,genus,Fabaceae,wfo-4000033144,0,NUE
+wfo-4000033475,"Rorippa Scop.",accepted,genus,Brassicaceae,wfo-4000033475,0,NUE
+wfo-4000032154,"Pueraria DC.",accepted,genus,Fabaceae,wfo-4000032154,0,NUE
+wfo-4000037221,"Symphyotrichum Nees",accepted,genus,Asteraceae,wfo-4000037221,0,NUE
+wfo-4000036889,"Strobilanthes Blume",accepted,genus,Acanthaceae,wfo-4000036889,0,NUE
+wfo-4000036608,"Sterculia L.",accepted,genus,Malvaceae,wfo-4000036608,0,NUE
+wfo-4000039411,"Triumfetta Plum. ex L.",accepted,genus,Malvaceae,wfo-4000039411,0,NUE
+wfo-4000039309,"Tripsacum L.",accepted,genus,Poaceae,wfo-4000039309,0,NUE
+wfo-4000038147,"Thelypteris Schmidel",accepted,genus,Thelypteridaceae,wfo-4000038147,0,NUE
+wfo-4000037799,"Terminalia L.",accepted,genus,Combretaceae,wfo-4000037799,0,NUE
+wfo-4000038303,"Thunbergia Retz.",accepted,genus,Acanthaceae,wfo-4000038303,0,NUE
+wfo-4000038030,"Teucrium L.",accepted,genus,Lamiaceae,wfo-4000038030,0,NUE
+wfo-4000038191,"Thespesia Sol. ex Corrêa",accepted,genus,Malvaceae,wfo-4000038191,0,NUE
+wfo-4000035900,"Spathoglottis Blume",accepted,genus,Orchidaceae,wfo-4000035900,0,NUE
+wfo-4000035801,"Sorghum Moench",accepted,genus,Poaceae,wfo-4000035801,0,NUE
+wfo-4000035760,"Sonchus L.",accepted,genus,Asteraceae,wfo-4000035760,0,NUE
+wfo-4000035688,"Solanum L.",accepted,genus,Solanaceae,wfo-4000035688,0,NUE
+wfo-4000036182,"Sporobolus R.Br.",accepted,genus,Poaceae,wfo-4000036182,0,NUE
+wfo-4000036112,"Spiranthes Rich.",accepted,genus,Orchidaceae,wfo-4000036112,0,NUE
+wfo-4000036162,"Spondias L.",accepted,genus,Anacardiaceae,wfo-4000036162,0,NUE
+wfo-4000035936,"Spermacoce L.",accepted,genus,Rubiaceae,wfo-4000035936,0,NUE
+wfo-4000036552,"Stenotaphrum Trin.",accepted,genus,Poaceae,wfo-4000036552,0,NUE
+wfo-4000036246,"Stachytarpheta Vahl",accepted,genus,Verbenaceae,wfo-4000036246,0,NUE
+wfo-4000037670,"Tectaria Cav.",accepted,genus,Tectariaceae,wfo-4000037670,0,NUE
+wfo-4000037774,"Tephrosia Pers.",accepted,genus,Fabaceae,wfo-4000037774,0,NUE
+wfo-4000037583,"Taraxacum F.H.Wigg.",accepted,genus,Asteraceae,wfo-4000037583,0,NUE
+wfo-4000037401,"Tacca J.R.Forst. & G.Forst.",accepted,genus,Dioscoreaceae,wfo-4000037401,0,NUE
+wfo-4000037446,"Tagetes L.",accepted,genus,Asteraceae,wfo-4000037446,0,NUE
+wfo-4000037381,"Syzygium Gaertn.",accepted,genus,Myrtaceae,wfo-4000037381,0,NUE
+wfo-4000037429,"Taeniophyllum Blume",accepted,genus,Orchidaceae,wfo-4000037429,0,NUE
+wfo-4000037293,"Synedrella Gaertn.",accepted,genus,Asteraceae,wfo-4000037293,0,NUE
+wfo-4000037591,"Tarenna Gaertn.",accepted,genus,Rubiaceae,wfo-4000037591,0,NUE
+wfo-4000039008,"Trichomanes L.",accepted,genus,Hymenophyllaceae,wfo-4000039008,0,NUE
+wfo-4000038490,"Tithonia Desf. ex Juss.",accepted,genus,Asteraceae,wfo-4000038490,0,NUE
+wfo-4000038694,"Trachoma Garay",accepted,genus,Orchidaceae,wfo-4000038694,0,NUE
+wfo-4000038438,"Timonius Rumph. ex DC.",accepted,genus,Rubiaceae,wfo-4000038438,0,NUE
+wfo-4000038807,"Trema Lour.",accepted,genus,Cannabaceae,wfo-4000038807,0,NUE
+wfo-4000038758,"Tradescantia Ruppius ex L. emend. M.Pell.",accepted,genus,Commelinaceae,wfo-4000038758,0,NUE
+wfo-4000020568,"Lantana L.",accepted,genus,Verbenaceae,wfo-4000020568,0,NUE
+wfo-4000020181,"Korthalsella Tiegh.",accepted,genus,Santalaceae,wfo-4000020181,0,NUE
+wfo-4000020328,"Lablab Adans.",accepted,genus,Fabaceae,wfo-4000020328,0,NUE
+wfo-4000020393,"Lactuca L.",accepted,genus,Asteraceae,wfo-4000020393,0,NUE
+wfo-4000020589,"Laportea Gaudich.",accepted,genus,Urticaceae,wfo-4000020589,0,NUE
+wfo-4000018643,"Hymenocallis Salisb.",accepted,genus,Amaryllidaceae,wfo-4000018643,0,NUE
+wfo-4000018138,"Homalanthus A.Juss.",accepted,genus,Euphorbiaceae,wfo-4000018138,0,NUE
+wfo-4000018438,"Huperzia Bernh.",accepted,genus,Lycopodiaceae,wfo-4000018438,0,NUE
+wfo-4000020832,"Lecanthus Wedd.",accepted,genus,Urticaceae,wfo-4000020832,0,NUE
+wfo-4000021308,"Leptopetalum Hook. & Arn.",accepted,genus,Rubiaceae,wfo-4000021308,0,NUE
+wfo-4000021089,"Lepidium L.",accepted,genus,Brassicaceae,wfo-4000021089,0,NUE
+wfo-4000021038,"Leonurus L.",accepted,genus,Lamiaceae,wfo-4000021038,0,NUE
+wfo-4000021031,"Leontodon L.",accepted,genus,Asteraceae,wfo-4000021031,0,NUE
+wfo-4000021482,"Leucaena Benth.",accepted,genus,Fabaceae,wfo-4000021482,0,NUE
+wfo-4000022005,"Litsea Lam.",accepted,genus,Lauraceae,wfo-4000022005,0,NUE
+wfo-4000021492,"Leucas R.Br.",accepted,genus,Lamiaceae,wfo-4000021492,0,NUE
+wfo-4000021390,"Lepturus R.Br.",accepted,genus,Poaceae,wfo-4000021390,0,NUE
+wfo-4000019411,"Ixora L.",accepted,genus,Rubiaceae,wfo-4000019411,0,NUE
+wfo-4000019218,"Ischaemum L.",accepted,genus,Poaceae,wfo-4000019218,0,NUE
+wfo-4000019529,"Jasminum L.",accepted,genus,Oleaceae,wfo-4000019529,0,NUE
+wfo-4000019763,"Kadua Cham. & Schltdl.",accepted,genus,Rubiaceae,wfo-4000019763,0,NUE
+wfo-4000019783,"Kalanchoe Adans.",accepted,genus,Crassulaceae,wfo-4000019783,0,NUE
+wfo-4000019058,"Indigofera L.",accepted,genus,Fabaceae,wfo-4000019058,0,NUE
+wfo-4000019094,"Inocarpus J.R.Forst. & G.Forst.",accepted,genus,Fabaceae,wfo-4000019094,0,NUE
+wfo-4000019160,"Ipomoea L.",accepted,genus,Convolvulaceae,wfo-4000019160,0,NUE
+wfo-4000019042,"Impatiens L.",accepted,genus,Balsaminaceae,wfo-4000019042,0,NUE
+wfo-4000017208,"Helianthus L.",accepted,genus,Asteraceae,wfo-4000017208,0,NUE
+wfo-4000017267,"Heliotropium L.",accepted,genus,Heliotropiaceae,wfo-4000017267,0,NUE
+wfo-4000015765,"Glochidion J.R.Forst. & G.Forst.",accepted,genus,Phyllanthaceae,wfo-4000015765,0,NUE
+wfo-4000015961,"Gomphrena L.",accepted,genus,Amaranthaceae,wfo-4000015961,0,NUE
+wfo-4000015539,"Geophila D.Don",accepted,genus,Rubiaceae,wfo-4000015539,0,NUE
+wfo-4000017539,"Heritiera Aiton",accepted,genus,Malvaceae,wfo-4000017539,0,NUE
+wfo-4000017873,"Hibiscus L.",accepted,genus,Malvaceae,wfo-4000017873,0,NUE
+wfo-4000017653,"Hetaeria Blume",accepted,genus,Orchidaceae,wfo-4000017653,0,NUE
+wfo-4000017556,"Hernandia L.",accepted,genus,Hernandiaceae,wfo-4000017556,0,NUE
+wfo-4000017950,"Hippeastrum Herb.",accepted,genus,Amaryllidaceae,wfo-4000017950,0,NUE
+wfo-4000014224,"Euphorbia L.",accepted,genus,Euphorbiaceae,wfo-4000014224,0,NUE
+wfo-4000013970,"Erythrina L.",accepted,genus,Fabaceae,wfo-4000013970,0,NUE
+wfo-4000014176,"Eulophia R.Br.",accepted,genus,Orchidaceae,wfo-4000014176,0,NUE
+wfo-4000014151,"Eugenia P.Micheli ex L.",accepted,genus,Myrtaceae,wfo-4000014151,0,NUE
+wfo-4000014195,"Euodia J.R.Forst. & G.Forst.",accepted,genus,Rutaceae,wfo-4000014195,0,NUE
+wfo-4000014894,"Foeniculum Mill.",accepted,genus,Apiaceae,wfo-4000014894,0,NUE
+wfo-4000014556,"Fagraea Thunb.",accepted,genus,Gentianaceae,wfo-4000014556,0,NUE
+wfo-4000014776,"Fimbristylis Vahl",accepted,genus,Cyperaceae,wfo-4000014776,0,NUE
+wfo-4000014570,"Falcataria (I.C.Nielsen) Barneby & J.W.Grimes",accepted,genus,Fabaceae,wfo-4000014570,0,NUE
+wfo-4000014727,"Ficus L.",accepted,genus,Moraceae,wfo-4000014727,0,NUE
+wfo-4000014833,"Flagellaria L.",accepted,genus,Flagellariaceae,wfo-4000014833,0,NUE
+wfo-4000014441,"Excoecaria L.",accepted,genus,Euphorbiaceae,wfo-4000014441,0,NUE
+wfo-4000014831,"Flacourtia Comm. ex L'Hér.",accepted,genus,Salicaceae,wfo-4000014831,0,NUE
+wfo-4000016262,"Grona Lour.",accepted,genus,Fabaceae,wfo-4000016262,0,NUE
+wfo-4000016348,"Guilandina L.",accepted,genus,Fabaceae,wfo-4000016348,0,NUE
+wfo-4000016210,"Grewia L.",accepted,genus,Malvaceae,wfo-4000016210,0,NUE
+wfo-4000016529,"Gymnosporia (Wight & Arn.) Hook.f.",accepted,genus,Celastraceae,wfo-4000016529,0,NUE
+wfo-4000016580,"Gynochthodes Blume",accepted,genus,Rubiaceae,wfo-4000016580,0,NUE
+wfo-4000016337,"Guettarda L.",accepted,genus,Rubiaceae,wfo-4000016337,0,NUE
+wfo-4000015137,"Furcraea Vent.",accepted,genus,Asparagaceae,wfo-4000015137,0,NUE
+wfo-4000015323,"Gardenia J.Ellis",accepted,genus,Rubiaceae,wfo-4000015323,0,NUE
+wfo-4000015486,"Geniostoma J.R.Forst. & G.Forst.",accepted,genus,Loganiaceae,wfo-4000015486,0,NUE
+wfo-4000030264,"Pleocnemia C.Presl",accepted,genus,Dryopteridaceae,wfo-4000030264,0,NUE
+wfo-4000027304,"Orthosiphon Benth.",accepted,genus,Lamiaceae,wfo-4000027304,0,NUE
+wfo-4000026984,"Oplismenus P.Beauv.",accepted,genus,Poaceae,wfo-4000026984,0,NUE
+wfo-4000027521,"Oxalis L.",accepted,genus,Oxalidaceae,wfo-4000027521,0,NUE
+wfo-4000027661,"Pachygone Miers",accepted,genus,Menispermaceae,wfo-4000027661,0,NUE
+wfo-4000027868,"Pandanus Parkinson",accepted,genus,Pandanaceae,wfo-4000027868,0,NUE
+wfo-4000030816,"Polyscias J.R.Forst. & G.Forst.",accepted,genus,Araliaceae,wfo-4000030816,0,NUE
+wfo-4000030996,"Portulaca L.",accepted,genus,Portulacaceae,wfo-4000030996,0,NUE
+wfo-4000031184,"Pritchardia Seem. & H.Wendl.",accepted,genus,Arecaceae,wfo-4000031184,0,NUE
+wfo-4000031214,"Proiphys Herb.",accepted,genus,Amaryllidaceae,wfo-4000031214,0,NUE
+wfo-4000031100,"Premna L.",accepted,genus,Lamiaceae,wfo-4000031100,0,NUE
+wfo-4000030880,"Pometia J.R.Forst. & G.Forst.",accepted,genus,Sapindaceae,wfo-4000030880,0,NUE
+wfo-4000031211,"Procris Comm. ex Juss.",accepted,genus,Urticaceae,wfo-4000031211,0,NUE
+wfo-4000028527,"Pemphis J.R.Forst. & G.Forst.",accepted,genus,Lythraceae,wfo-4000028527,0,NUE
+wfo-4000028620,"Pentapogon R.Br.",accepted,genus,Poaceae,wfo-4000028620,0,NUE
+wfo-4000028287,"Paspalum L.",accepted,genus,Poaceae,wfo-4000028287,0,NUE
+wfo-4000028681,"Peperomia Ruiz & Pav.",accepted,genus,Piperaceae,wfo-4000028681,0,NUE
+wfo-4000028296,"Passiflora L.",accepted,genus,Passifloraceae,wfo-4000028296,0,NUE
+wfo-4000029927,"Pittosporum Banks ex Gaertn.",accepted,genus,Pittosporaceae,wfo-4000029927,0,NUE
+wfo-4000030030,"Planchonella Pierre",accepted,genus,Sapotaceae,wfo-4000030030,0,NUE
+wfo-4000029794,"Pinus L.",accepted,genus,Pinaceae,wfo-4000029794,0,NUE
+wfo-4000029808,"Piper L.",accepted,genus,Piperaceae,wfo-4000029808,0,NUE
+wfo-4000029881,"Pisonia Plum. ex L.",accepted,genus,Nyctaginaceae,wfo-4000029881,0,NUE
+wfo-4000029847,"Pipturus Wedd.",accepted,genus,Urticaceae,wfo-4000029847,0,NUE
+wfo-4000030044,"Plantago L.",accepted,genus,Plantaginaceae,wfo-4000030044,0,NUE
+wfo-4000029665,"Pilea Lindl.",accepted,genus,Urticaceae,wfo-4000029665,0,NUE
+wfo-4000029099,"Phaleria Jack",accepted,genus,Thymelaeaceae,wfo-4000029099,0,NUE
+wfo-4000029503,"Physalis L.",accepted,genus,Solanaceae,wfo-4000029503,0,NUE
+wfo-4000029338,"Phreatia Lindl.",accepted,genus,Orchidaceae,wfo-4000029338,0,NUE
+wfo-4000029389,"Phyllanthus L.",accepted,genus,Phyllanthaceae,wfo-4000029389,0,NUE
+wfo-0000280101,"Polyscias multijuga (A.Gray) Harms",accepted,species,Araliaceae,wfo-0000280101,0,NUE
+wfo-0000280123,"Polyscias pinnata J.R.Forst. & G.Forst.",accepted,species,Araliaceae,wfo-0000280123,0,NUE
+wfo-0000280069,"Polyscias guilfoylei (W.Bull) L.H.Bailey",accepted,species,Araliaceae,wfo-0000280069,0,NUE
+wfo-0000297077,"Ricinus communis L.",accepted,species,Euphorbiaceae,wfo-0000297077,0,NUE
+wfo-0000300715,"Salvia coccinea Buc'hoz ex Etl.",accepted,species,Lamiaceae,wfo-0000300715,0,NUE
+wfo-0000282865,"Premna tahitensis Schauer",accepted,species,Lamiaceae,wfo-0000282865,0,NUE
+wfo-0000282838,"Premna serratifolia L.",accepted,species,Lamiaceae,wfo-0000282838,0,NUE
+wfo-0000283280,"Pritchardia pacifica Seem. & H.Wendl.",accepted,species,Arecaceae,wfo-0000283280,0,NUE
+wfo-0000284421,"Psidium guajava L.",accepted,species,Myrtaceae,wfo-0000284421,0,NUE
+wfo-0000286175,"Psychotria insularum A.Gray",accepted,species,Rubiaceae,wfo-0000286175,0,NUE
+wfo-0000223016,"Lantana camara L.",accepted,species,Verbenaceae,wfo-0000223016,0,NUE
+wfo-0000220534,"Kadua romanzoffiensis Cham. & Schltdl.",accepted,species,Rubiaceae,wfo-0000220534,0,NUE
+wfo-0000232239,"Macaranga seemannii (Müll.Arg.) Müll.Arg.",accepted,species,Euphorbiaceae,wfo-0000232239,0,NUE
+wfo-0000231981,"Macaranga harveyana Müll.Arg.",accepted,species,Euphorbiaceae,wfo-0000231981,0,NUE
+wfo-0000232240,"Macaranga seemannii var. seemannii ",accepted,variety,Euphorbiaceae,wfo-0000232240,0,NUE
+wfo-0000226949,"Leucas decemdentata var. decemdentata ",accepted,variety,Lamiaceae,wfo-0000226949,0,NUE
+wfo-0000226947,"Leucas decemdentata (Willd.) Sm.",accepted,species,Lamiaceae,wfo-0000226947,0,NUE
+wfo-0000218266,"Ixora calcicola A.C.Sm.",accepted,species,Rubiaceae,wfo-0000218266,0,NUE
+wfo-0000214728,"Senna alata (L.) Roxb.",accepted,species,Fabaceae,wfo-0000214728,0,NUE
+wfo-0000224677,"Leonurus japonicus Houtt.",accepted,species,Lamiaceae,wfo-0000224677,0,NUE
+wfo-0000210917,"Crotalaria micans Link",accepted,species,Fabaceae,wfo-0000210917,0,NUE
+wfo-0000210929,"Crotalaria verrucosa L.",accepted,species,Fabaceae,wfo-0000210929,0,NUE
+wfo-0000203860,"Tephrosia purpurea (L.) Pers.",accepted,species,Fabaceae,"wfo-0000203860,wfo-0001061639",0,"NUE,NUE"
+wfo-0000206771,"Derris montana Benth.",accepted,species,Fabaceae,wfo-0000206771,0,NUE
+wfo-0000209692,"Adenanthera pavonina var. pavonina ",accepted,variety,Fabaceae,wfo-0000209692,0,NUE
+wfo-0000192942,"Schleinitzia insularum (Guill.) Burkart",accepted,species,Fabaceae,wfo-0000192942,0,NUE
+wfo-0000193267,"Abrus precatorius subsp. precatorius ",accepted,subspecies,Fabaceae,wfo-0000193267,0,NUE
+wfo-0000192713,"Indigofera hirsuta L.",accepted,species,Fabaceae,wfo-0000192713,0,NUE
+wfo-0000193854,"Pueraria montana var. lobata (Willd.) Maesen & S.M.Almeida ex Sanjappa & Predeep",accepted,variety,Fabaceae,wfo-0000193854,0,NUE
+wfo-0000188432,"Rhynchosia minima var. minima ",accepted,variety,Fabaceae,wfo-0000188432,0,NUE
+wfo-0000188199,"Inocarpus fagifer (Parkinson ex F.A.Zorn) Fosberg",accepted,species,Fabaceae,wfo-0000188199,0,NUE
+wfo-0000188157,"Mucuna gigantea subsp. gigantea ",accepted,subspecies,Fabaceae,wfo-0000188157,0,NUE
+wfo-0000187002,"Chamaecrista mimosoides (L.) Greene",accepted,species,Fabaceae,wfo-0000187002,0,NUE
+wfo-0000192057,"Dendrolobium umbellatum (L.) Benth.",accepted,species,Fabaceae,wfo-0000192057,0,NUE
+wfo-0000189858,"Canavalia rosea (Sw.) DC.",accepted,species,Fabaceae,wfo-0000189858,0,NUE
+wfo-0000253151,"Ochrosia oppositifolia K.Schum.",accepted,species,Apocynaceae,wfo-0000253151,0,NUE
+wfo-0000253230,"Ocimum basilicum L.",accepted,species,Lamiaceae,wfo-0000253230,0,NUE
+wfo-0000252746,"Oberonia equitans (G.Forst.) Mutel",accepted,species,Orchidaceae,wfo-0000252746,0,NUE
+wfo-0000253537,"Ocimum tenuiflorum L.",accepted,species,Lamiaceae,wfo-0000253537,0,NUE
+wfo-0000245941,"Morinda citrifolia L.",accepted,species,Rubiaceae,wfo-0000245941,0,NUE
+wfo-0000235507,"Manihot esculenta Crantz",accepted,species,Euphorbiaceae,wfo-0000235507,0,NUE
+wfo-0000251655,"Nervilia concolor (Blume) Schltr.",accepted,species,Orchidaceae,wfo-0000251655,0,NUE
+wfo-0000272342,"Phyllanthus virgatus G.Forst.",accepted,species,Phyllanthaceae,wfo-0000272342,0,NUE
+wfo-0000254905,"Acalypha wilkesiana Müll.Arg.",accepted,species,Euphorbiaceae,wfo-0000254905,0,NUE
+wfo-0000261111,"Orthosiphon aristatus (Blume) Miq.",accepted,species,Lamiaceae,wfo-0000261111,0,NUE
+wfo-0000270441,"Phyllanthus amarus Schumach. & Thonn.",accepted,species,Phyllanthaceae,wfo-0000270441,0,NUE
+wfo-0000270167,"Phreatia micrantha (A.Rich.) Lindl.",accepted,species,Orchidaceae,wfo-0000270167,0,NUE
+wfo-0000270114,"Phreatia inversa Schltr.",accepted,species,Orchidaceae,wfo-0000270114,0,NUE
+wfo-0000270847,"Phyllanthus debilis J.G.Klein ex Willd.",accepted,species,Phyllanthaceae,wfo-0000270847,0,NUE
+wfo-0000274081,"Planchonella chartacea H.J.Lam",accepted,species,Sapotaceae,wfo-0000274081,0,NUE
+wfo-0000274277,"Planchonella tahitensis (Nadeaud) Pierre ex Dubard",accepted,species,Sapotaceae,wfo-0000274277,0,NUE
+wfo-0000274127,"Planchonella garberi Christoph.",accepted,species,Sapotaceae,wfo-0000274127,0,NUE
+wfo-0000274190,"Planchonella membranacea H.J.Lam",accepted,species,Sapotaceae,wfo-0000274190,0,NUE
+wfo-0000274283,"Planchonella torricellensis (K.Schum.) H.J.Lam",accepted,species,Sapotaceae,wfo-0000274283,0,NUE
+wfo-0000312121,"Spathoglottis plicata Blume",accepted,species,Orchidaceae,wfo-0000312121,0,NUE
+wfo-0000315010,"Stachytarpheta urticifolia Sims",accepted,species,Verbenaceae,wfo-0000315010,0,NUE
+wfo-0000312796,"Spermacoce tenuior L.",accepted,species,Rubiaceae,wfo-0000312796,0,NUE
+wfo-0000313100,"Spiranthes australis (R.Br.) Lindl.",accepted,species,Orchidaceae,wfo-0000313100,0,NUE
+wfo-0000312826,"Spermacoce verticillata L.",accepted,species,Rubiaceae,wfo-0000312826,0,NUE
+wfo-0000301748,"Salvia occidentalis Sw.",accepted,species,Lamiaceae,wfo-0000301748,0,NUE
+wfo-0000322714,"Teucrium vesicarium Mill.",accepted,species,Lamiaceae,wfo-0000322714,0,NUE
+wfo-0000321135,"Tarenna sambucina var. sambucina ",accepted,variety,Rubiaceae,wfo-0000321135,0,NUE
+wfo-0000321131,"Tarenna sambucina (G.Forst.) T.Durand ex Drake",accepted,species,Rubiaceae,wfo-0000321131,0,NUE
+wfo-0000305487,"Baccaurea seemannii (Müll.Arg.) Müll.Arg.",accepted,species,Phyllanthaceae,wfo-0000305487,0,NUE
+wfo-0000320302,"Taeniophyllum fasciola (G.Forst.) Seem.",accepted,species,Orchidaceae,wfo-0000320302,0,NUE
+wfo-0000318460,"Syzygium clusiifolium (A.Gray) Müll.Berol.",accepted,species,Myrtaceae,wfo-0000318460,0,NUE
+wfo-0000318961,"Syzygium malaccense (L.) Merr. & L.M.Perry",accepted,species,Myrtaceae,wfo-0000318961,0,NUE
+wfo-0000318507,"Syzygium corynocarpum (A.Gray) Müll.Berol.",accepted,species,Myrtaceae,wfo-0000318507,0,NUE
+wfo-0000318789,"Syzygium inophylloides (A.Gray) Müll.Berol.",accepted,species,Myrtaceae,wfo-0000318789,0,NUE
+wfo-0000318554,"Syzygium dealatum (Burkill) A.C.Sm.",accepted,species,Myrtaceae,wfo-0000318554,0,NUE
+wfo-0000319382,"Syzygium samarangense (Blume) Merr. & L.M.Perry",accepted,species,Myrtaceae,wfo-0000319382,0,NUE
+wfo-0001268007,"Euodia hortensis J.R.Forst. & G.Forst.",accepted,species,Rutaceae,wfo-0001268007,0,NUE
+wfo-0001281725,"Phaleria disperma (G.Forst.) Baill.",accepted,species,Thymelaeaceae,wfo-0001281725,0,NUE
+wfo-0001282465,"Wikstroemia coriacea Seem.",accepted,species,Thymelaeaceae,wfo-0001282465,0,NUE
+wfo-0001237904,"Pisonia grandis R.Br.",accepted,species,Nyctaginaceae,wfo-0001237904,0,NUE
+wfo-0001224954,"Davallia heterophylla Sm.",accepted,species,Davalliaceae,wfo-0001224954,0,NUE
+wfo-0001225313,"Zehneria mucronata Miq.",accepted,species,Cucurbitaceae,wfo-0001225313,0,NUE
+wfo-0001244132,"Trema tomentosum (Roxb.) H.Hara",accepted,species,Cannabaceae,wfo-0001244132,0,NUE
+wfo-0001242548,"Citrus aurantiifolia (Christm.) Swingle",accepted,species,Rutaceae,wfo-0001242548,0,NUE
+wfo-0001244706,"Vaginularia junghuhnii Mett.",accepted,species,Pteridaceae,wfo-0001244706,0,NUE
+wfo-0001242627,"Pleocnemia leuzeana (Gaudich.) C.Presl",accepted,species,Dryopteridaceae,wfo-0001242627,0,NUE
+wfo-0001244143,"Trema cannabina var. cannabina ",accepted,variety,Cannabaceae,wfo-0001244143,0,NUE
+wfo-0001220933,"Triumfetta procumbens G.Forst.",accepted,species,Malvaceae,wfo-0001220933,0,NUE
+wfo-0001230610,"Lecanthus peduncularis (Royle) Wedd.",accepted,species,Urticaceae,wfo-0001230610,0,NUE
+wfo-0001248013,"Diplazium proliferum (Lam.) Thouars",accepted,species,Athyriaceae,wfo-0001248013,0,NUE
+wfo-0001250316,"Cleome viscosa var. viscosa ",accepted,variety,Cleomaceae,wfo-0001250316,0,NUE
+wfo-0001115201,"Angiopteris evecta (Forst.) Hoffm.",accepted,species,Marattiaceae,wfo-0001115201,0,NUE
+wfo-0001125082,"Antrophyum plantagineum Kaulf.",accepted,species,Pteridaceae,wfo-0001125082,0,NUE
+wfo-0001127941,"Tectaria latifolia Copel.",accepted,species,Tectariaceae,wfo-0001127941,0,NUE
+wfo-0001116668,"Asplenium laserpitiifolium Lam.",accepted,species,Aspleniaceae,wfo-0001116668,0,NUE
+wfo-0001116070,"Tectaria dissecta (G.Forst.) Lellinger",accepted,species,Tectariaceae,wfo-0001116070,0,NUE
+wfo-0001330469,"Falcataria falcata (L.) Greuter & R.Rankin",accepted,species,Fabaceae,wfo-0001330469,0,NUE
+wfo-0001316375,"Plantago major subsp. major ",accepted,subspecies,Plantaginaceae,wfo-0001316375,0,NUE
+wfo-0001327178,"Asplenium australasicum f. australasicum ",unplaced,form,,wfo-0001327178,0,NUE
+wfo-0001298172,"Ipomoea littoralis Blume",accepted,species,Convolvulaceae,wfo-0001298172,0,NUE
+wfo-0001298154,"Ipomoea cairica (L.) Sweet",accepted,species,Convolvulaceae,wfo-0001298154,0,NUE
+wfo-0001297246,"Ipomoea batatas (L.) Lam.",accepted,species,Convolvulaceae,wfo-0001297246,0,NUE
+wfo-0001296688,"Operculina turpethum (L.) Silva Manso",accepted,species,Convolvulaceae,wfo-0001296688,0,NUE
+wfo-0001297295,"Ipomoea indica (Burm.) Merr.",accepted,species,Convolvulaceae,wfo-0001297295,0,NUE
+wfo-0001297200,"Cuscuta campestris Yunck.",accepted,species,Convolvulaceae,wfo-0001297200,0,NUE
+wfo-0001297273,"Ipomoea violacea L.",accepted,species,Convolvulaceae,wfo-0001297273,0,NUE
+wfo-0001296677,"Ipomoea quamoclit L.",accepted,species,Convolvulaceae,wfo-0001296677,0,NUE
+wfo-0001299505,"Kalanchoe daigremontiana Raym.-Hamet & H.Perrier",accepted,species,Crassulaceae,wfo-0001299505,0,NUE
+wfo-0001356738,"Pseuderanthemum maculatum (G.Lodd.) I.M.Turner",accepted,species,Acanthaceae,wfo-0001356738,0,NUE
+wfo-0001340626,"Cenchrus elegans (Hassk.) Veldkamp",accepted,species,Poaceae,wfo-0001340626,0,NUE
+wfo-0001342707,"Strobilanthes alternata (Burm.f.) Moylan ex J.R.I.Wood",accepted,species,Acanthaceae,wfo-0001342707,0,NUE
+wfo-0001342538,"Leptopetalum foetidum (G.Forst.) Neupane & N.Wikstr.",accepted,species,Rubiaceae,wfo-0001342538,0,NUE
+wfo-0001342537,"Leptopetalum biflorum (L.) Neupane & N.Wikstr.",accepted,species,Rubiaceae,wfo-0001342537,0,NUE
+wfo-0001216864,"Rorippa sarmentosa (G.Forst. ex DC.) J.F.Macbr.",accepted,species,Brassicaceae,wfo-0001216864,0,NUE
+wfo-0001143392,"Pipturus argenteus (G.Forst.) Wedd.",accepted,species,Urticaceae,wfo-0001143392,0,NUE
+wfo-0001143400,"Laportea interrupta (L.) Chew",accepted,species,Urticaceae,wfo-0001143400,0,NUE
+wfo-0001109990,"Asplenium australasicum Hook.",accepted,species,Aspleniaceae,wfo-0001109990,0,NUE
+wfo-0001109597,"Psilotum nudum (L.) P.Beauv.",accepted,species,Psilotaceae,wfo-0001109597,0,NUE
+wfo-0001109343,"Asplenium polyodon G.Forst.",accepted,species,Aspleniaceae,wfo-0001109343,0,NUE
+wfo-0001109174,"Nephrolepis hirsutula (G.Forst.) C.Presl",accepted,species,Nephrolepidaceae,wfo-0001109174,0,NUE
+wfo-0001107476,"Schizaea dichotoma (L.) Sm.",accepted,species,Schizaeaceae,wfo-0001107476,0,NUE
+wfo-0001107369,"Nephrolepis biserrata (Sw.) Schott",accepted,species,Nephrolepidaceae,wfo-0001107369,0,NUE
+wfo-0001107864,"Pteris tripartita Sw.",accepted,species,Pteridaceae,wfo-0001107864,0,NUE
+wfo-0001109041,"Ophioglossum petiolatum Hook.",accepted,species,Ophioglossaceae,wfo-0001109041,0,NUE
+wfo-0001108088,"Asplenium aethiopicum (Burm.f.) Becherer",accepted,species,Aspleniaceae,wfo-0001108088,0,NUE
+wfo-0001111449,"Davallia solida (Forst.) Sw.",accepted,species,Davalliaceae,wfo-0001111449,0,NUE
+wfo-0000976834,"Gynochthodes epiphytica (Rech.) A.C.Sm. & S.P.Darwin",accepted,species,Rubiaceae,wfo-0000976834,0,NUE
+wfo-0000976249,"Guettarda speciosa L.",accepted,species,Rubiaceae,wfo-0000976249,0,NUE
+wfo-0000983002,"Homalanthus nutans Guill.",accepted,species,Euphorbiaceae,wfo-0000983002,0,NUE
+wfo-0000981886,"Hetaeria oblongifolia Blume",accepted,species,Orchidaceae,wfo-0000981886,0,NUE
+wfo-0000972390,"Geophila herbacea (Jacq.) K.Schum.",accepted,species,Rubiaceae,wfo-0000972390,0,NUE
+wfo-0000973524,"Glochidion ramiflorum J.R.Forst. & G.Forst.",accepted,species,Phyllanthaceae,wfo-0000973524,0,NUE
+wfo-0000971202,"Gardenia taitensis DC.",accepted,species,Rubiaceae,wfo-0000971202,0,NUE
+wfo-0000964195,"Euphorbia prostrata Aiton",accepted,species,Euphorbiaceae,wfo-0000964195,0,NUE
+wfo-0000965117,"Amorphophallus paeoniifolius (Dennst.) Nicolson",accepted,species,Araceae,wfo-0000965117,0,NUE
+wfo-0000965115,"Euphorbia tinianensis Hosok.",accepted,species,Euphorbiaceae,wfo-0000965115,0,NUE
+wfo-0000960215,"Acalypha lanceolata var. lanceolata ",accepted,variety,Euphorbiaceae,wfo-0000960215,0,NUE
+wfo-0000960192,"Eulophia pulchra (Thouars) Lindl.",accepted,species,Orchidaceae,wfo-0000960192,0,NUE
+wfo-0000958813,"Eugenia reinwardtiana (Blume) DC.",accepted,species,Myrtaceae,wfo-0000958813,0,NUE
+wfo-0000959411,"Eugenia uniflora L.",accepted,species,Myrtaceae,wfo-0000959411,0,NUE
+wfo-0000959997,"Acalypha lanceolata Willd.",accepted,species,Euphorbiaceae,wfo-0000959997,0,NUE
+wfo-0000963785,"Euphorbia pallens Dillwyn",accepted,species,Euphorbiaceae,wfo-0000963785,0,NUE
+wfo-0000962575,"Euphorbia hirta L.",accepted,species,Euphorbiaceae,wfo-0000962575,0,NUE
+wfo-0000962646,"Euphorbia hypericifolia L.",accepted,species,Euphorbiaceae,wfo-0000962646,0,NUE
+wfo-0000965883,"Excoecaria agallocha L.",accepted,species,Euphorbiaceae,wfo-0000965883,0,NUE
+wfo-0000956528,"Alyxia stellata Roem. & Schult.",accepted,species,Apocynaceae,wfo-0000956528,0,NUE
+wfo-0001095993,"Coix lacryma-jobi var. lacryma-jobi ",accepted,variety,Poaceae,wfo-0001095993,0,NUE
+wfo-0001096754,"Digitaria setigera var. setigera ",accepted,variety,Poaceae,wfo-0001096754,0,NUE
+wfo-0001096778,"Zea mays subsp. mays ",accepted,subspecies,Poaceae,wfo-0001096778,0,NUE
+wfo-0001105004,"Portulaca lutea Sol. ex G.Forst.",accepted,species,Portulacaceae,wfo-0001105004,0,NUE
+wfo-0001091116,"Passiflora aurantia G.Forst.",accepted,species,Passifloraceae,wfo-0001091116,0,NUE
+wfo-0001091697,"Pinus caribaea var. caribaea ",accepted,variety,Pinaceae,wfo-0001091697,0,NUE
+wfo-0001097742,"Dichanthium annulatum var. annulatum ",accepted,variety,Poaceae,wfo-0001097742,0,NUE
+wfo-0001107183,"Acrostichum aureum L.",accepted,species,Pteridaceae,wfo-0001107183,0,NUE
+wfo-0001029216,"Solanum lycopersicum L.",accepted,species,Solanaceae,wfo-0001029216,0,NUE
+wfo-0001030814,"Solanum repandum G.Forst.",accepted,species,Solanaceae,wfo-0001030814,0,NUE
+wfo-0001032453,"Solanum viride Spreng.",accepted,species,Solanaceae,wfo-0001032453,0,NUE
+wfo-0001030090,"Solanum opacum A.Braun & C.D.Bouché",accepted,species,Solanaceae,wfo-0001030090,0,NUE
+wfo-0001032507,"Solanum wendlandii Hook.f.",accepted,species,Solanaceae,wfo-0001032507,0,NUE
+wfo-0001023766,"Nicotiana fragrans Hook.",accepted,species,Solanaceae,wfo-0001023766,0,NUE
+wfo-0001023987,"Nicotiana tabacum L.",accepted,species,Solanaceae,wfo-0001023987,0,NUE
+wfo-0001024566,"Physalis angulata L.",accepted,species,Solanaceae,wfo-0001024566,0,NUE
+wfo-0001024766,"Physalis lagascae Roem. & Schult.",accepted,species,Solanaceae,wfo-0001024766,0,NUE
+wfo-0001020090,"Capsicum frutescens L.",accepted,species,Solanaceae,wfo-0001020090,0,NUE
+wfo-0001021339,"Datura metel L.",accepted,species,Solanaceae,wfo-0001021339,0,NUE
+wfo-0001024896,"Physalis peruviana L.",accepted,species,Solanaceae,wfo-0001024896,0,NUE
+wfo-0001025888,"Solanum amicorum Benth.",accepted,species,Solanaceae,wfo-0001025888,0,NUE
+wfo-0001026534,"Solanum betaceum Cav.",accepted,species,Solanaceae,wfo-0001026534,0,NUE
+wfo-0001063020,"Xylosma orbiculata (J.R.Forst. & G.Forst.) G.Forst.",accepted,species,Salicaceae,wfo-0001063020,0,NUE
+wfo-0001065157,"Scaevola taccada (Gaertn.) Roxb.",accepted,species,Goodeniaceae,wfo-0001065157,0,NUE
+wfo-0001043025,"Gynochthodes myrtifolia (A.Gray) Razafim. & B.Bremer",accepted,species,Rubiaceae,wfo-0001043025,0,NUE
+wfo-0001039981,"Asystasia gangetica var. gangetica ",accepted,variety,Acanthaceae,wfo-0001039981,0,NUE
+wfo-0001076664,"Malvastrum coromandelianum subsp. coromandelianum ",accepted,subspecies,Malvaceae,wfo-0001076664,0,NUE
+wfo-0001076687,"Urena lobata subsp. lobata ",accepted,subspecies,Malvaceae,wfo-0001076687,0,NUE
+wfo-0001077671,"Sida rhombifolia var. rhombifolia ",accepted,variety,Malvaceae,wfo-0001077671,0,NUE
+wfo-0001070120,"Ocimum basilicum var. basilicum ",accepted,variety,Lamiaceae,wfo-0001070120,0,NUE
+wfo-0001068887,"Cyclospermum leptophyllum var. leptophyllum ",accepted,variety,Apiaceae,wfo-0001068887,0,NUE
+wfo-0001075872,"Pemphis acidula J.R.Forst. & G.Forst.",accepted,species,Lythraceae,wfo-0001075872,0,NUE
+wfo-0000720607,"Hernandia moerenhoutiana Guill.",accepted,species,Hernandiaceae,wfo-0000720607,0,NUE
+wfo-0000720326,"Heritiera ornithocephala Kosterm.",accepted,species,Malvaceae,wfo-0000720326,0,NUE
+wfo-0000720609,"Hernandia nymphaeifolia (C.Presl) Kubitzki",accepted,species,Hernandiaceae,wfo-0000720609,0,NUE
+wfo-0000730261,"Impatiens balsamina L.",accepted,species,Balsaminaceae,wfo-0000730261,0,NUE
+wfo-0000727150,"Proiphys amboinensis (L.) Herb.",accepted,species,Amaryllidaceae,wfo-0000727150,0,NUE
+wfo-0000731667,"Pandanus dubius Spreng.",accepted,species,Pandanaceae,wfo-0000731667,0,NUE
+wfo-0000725426,"Pandanus tectorius Parkinson ex Du Roi",accepted,species,Pandanaceae,wfo-0000725426,0,NUE
+wfo-0000723007,"Hibiscus rosa-sinensis L.",accepted,species,Malvaceae,wfo-0000723007,0,NUE
+wfo-0000664268,"Elaeocarpus floridanus Hemsl.",accepted,species,Elaeocarpaceae,wfo-0000664268,0,NUE
+wfo-0000661874,"Hippeastrum vittatum (L'Hér.) Herb.",accepted,species,Amaryllidaceae,wfo-0000661874,0,NUE
+wfo-0000641021,"Dendrocnide harveyi (Seem.) Chew",accepted,species,Urticaceae,wfo-0000641021,0,NUE
+wfo-0000653170,"Dodonaea viscosa Jacq.",accepted,species,Sapindaceae,wfo-0000653170,0,NUE
+wfo-0000649683,"Diospyros samoensis A.Gray",accepted,species,Ebenaceae,wfo-0000649683,0,NUE
+wfo-0000648954,"Diospyros foliosa (Rich. ex A.Gray) Bakh.",accepted,species,Ebenaceae,wfo-0000648954,0,NUE
+wfo-0000666265,"Elattostachys apetala Radlk.",accepted,species,Sapindaceae,wfo-0000666265,0,NUE
+wfo-0000774825,"Barringtonia asiatica Kurz",accepted,species,Lecythidaceae,wfo-0000774825,0,NUE
+wfo-0000628245,"Cryptocarya turbinata Gillespie",accepted,species,Lauraceae,wfo-0000628245,0,NUE
+wfo-0000628801,"Cucumis anguria L.",accepted,species,Cucurbitaceae,wfo-0000628801,0,"NUE,NUE"
+wfo-0000631658,"Cycas seemannii A.Braun",accepted,species,Cycadaceae,wfo-0000631658,0,NUE
+wfo-0000632147,"Cyclospermum leptophyllum (Pers.) Sprague ex Britton & P.Wilson",unplaced,species,,wfo-0000632147,0,NUE
+wfo-0000619648,"Orthosiphon aristatus var. aristatus ",accepted,variety,Lamiaceae,wfo-0000619648,0,NUE
+wfo-0000635874,"Cyrtandra samoensis A.Gray",accepted,species,Gesneriaceae,wfo-0000635874,0,NUE
+wfo-0000634742,"Asparagus setaceus (Kunth) Jessop",accepted,species,Asparagaceae,wfo-0000634742,0,NUE
+wfo-0000621005,"Cordia subcordata Lam.",accepted,species,Cordiaceae,wfo-0000621005,0,NUE
+wfo-0000626552,"Timonius uniflorus (Banks ex C.F.Gaertn.) Govaerts",accepted,species,Rubiaceae,wfo-0000626552,0,NUE
+wfo-0000764243,"Cordyline fruticosa (L.) A.Chev.",accepted,species,Asparagaceae,wfo-0000764243,0,NUE
+wfo-0000752515,"Zephyranthes rosea Lindl.",accepted,species,Amaryllidaceae,wfo-0000752515,0,NUE
+wfo-0000755919,"Allium cepa L.",accepted,species,Amaryllidaceae,wfo-0000755919,0,NUE
+wfo-0000768263,"Furcraea foetida (L.) Haw.",accepted,species,Asparagaceae,wfo-0000768263,0,NUE
+wfo-0000706024,"Gomphrena globosa L.",accepted,species,Amaranthaceae,wfo-0000706024,0,NUE
+wfo-0000696286,"Geniostoma rupestre J.R.Forst. & G.Forst.",accepted,species,Loganiaceae,wfo-0000696286,0,NUE
+wfo-0000696293,"Geniostoma rupestre var. glaberrimum (Benth.) B.J.Conn",accepted,variety,Loganiaceae,wfo-0000696293,0,NUE
+wfo-0000710231,"Grewia prunifolia A.Gray",accepted,species,Malvaceae,wfo-0000710231,0,NUE
+wfo-0000712887,"Gymnosporia crenata (G.Forst.) Seem.",accepted,species,Celastraceae,wfo-0000712887,0,NUE
+wfo-0000718388,"Heliotropium anomalum Hook. & Arn.",accepted,species,Heliotropiaceae,wfo-0000718388,0,NUE
+wfo-0000685520,"Fagraea berteroana A.Gray ex Benth.",accepted,species,Gentianaceae,wfo-0000685520,0,NUE
+wfo-0000690611,"Ficus tinctoria G.Forst.",accepted,species,Moraceae,wfo-0000690611,0,"NUE,NUE"
+wfo-0000691487,"Foeniculum vulgare Mill.",accepted,species,Apiaceae,wfo-0000691487,0,NUE
+wfo-0000690227,"Ficus scabra G.Forst.",accepted,species,Moraceae,wfo-0000690227,0,NUE
+wfo-0000689113,"Ficus longecuspidata Warb.",accepted,species,Moraceae,wfo-0000689113,0,NUE
+wfo-0000688518,"Ficus godeffroyi Warb.",accepted,species,Moraceae,wfo-0000688518,0,NUE
+wfo-0000689487,"Ficus obliqua G.Forst.",accepted,species,Moraceae,wfo-0000689487,0,NUE
+wfo-0000689860,"Ficus prolixa G.Forst.",accepted,species,Moraceae,wfo-0000689860,0,NUE
+wfo-1000030136,"Glochidion samoanum (Müll.Arg.) R.W.Bouman",accepted,species,Phyllanthaceae,wfo-0000922430,0,NUE
+wfo-0000268113,"Phaius tankervilleae (Banks) Blume",accepted,species,Orchidaceae,wfo-1000021551,0,NUE
+wfo-0001266000,"Trema tomentosum var. viridis (Planch.) Hewson",accepted,variety,Cannabaceae,wfo-0001383074,0,NUE
+wfo-0001247849,"Microsorum membranifolium (R.Br.) Ching",accepted,species,Polypodiaceae,wfo-0001429453,0,NUE
+wfo-0001041806,"Streblus anthropophagorum (Seem.) Corner",accepted,species,Moraceae,wfo-0000473875,0,NUE
+wfo-1000028748,"Reholttumia rodigasiana (T.Moore) S.E.Fawc. & A.R.Sm.",accepted,species,Thelypteridaceae,wfo-0000153567,0,NUE
+wfo-0000152854,"Pneumatopteris transversaria (Brack.) Holttum",accepted,species,Thelypteridaceae,wfo-0000153660,0,NUE
+wfo-0000129622,"Symphyotrichum laeve (L.) Á.Löve & D.Löve",accepted,species,Asteraceae,wfo-0000052792,0,NUE
+wfo-0001296605,"Santaloides minor (Gaertn.) G.Schellenb.",accepted,species,Connaraceae,wfo-0000403186,0,NUE
+wfo-4000030736,"Polygala L.",accepted,genus,Polygalaceae,wfo-4000035066,0,NUE
+wfo-4000036824,"Streblus Lour.",accepted,genus,Moraceae,wfo-4000028181,0,NUE
+wfo-4000024217,"Microsorum Link",accepted,genus,Polypodiaceae,wfo-4000029494,0,NUE
+wfo-0000412108,"Breynia disticha J.R.Forst. & G.Forst.",accepted,species,Phyllanthaceae,wfo-0000271638,0,NUE
+wfo-0000145769,"Didymoglossum tahitense (Nadeaud) Ebihara & K.Iwats.",accepted,species,Hymenophyllaceae,wfo-0001116561,0,NUE
+wfo-1000006272,"Phlegmariurus australis (Willd.) A.R.Field",accepted,species,Lycopodiaceae,wfo-0001328386,0,NUE
+wfo-0001041817,"Amblovenatum opulentum (Kaulf.) J.P.Roux",accepted,species,Thelypteridaceae,wfo-0001109427,0,NUE
+wfo-1000029131,"Strophocaulon invisum (G.Forst.) S.E.Fawc. & A.R.Sm.",accepted,species,Thelypteridaceae,wfo-0001109406,0,NUE
+wfo-0001109728,"Ophioderma pendula (L.) C.Presl",accepted,species,Ophioglossaceae,wfo-0001107518,0,NUE
+wfo-0001107365,"Microsorum scolopendria (Burm.f.) Copel.",accepted,species,Polypodiaceae,wfo-0001111519,0,NUE
+wfo-0000962521,"Euphorbia heterophylla var. cyathophora (Murray) Griseb.",accepted,variety,Euphorbiaceae,wfo-0000961612,0,NUE
+wfo-1200118404,"Sabdariffa diversifolia subsp. diversifolia ",accepted,subspecies,Malvaceae,wfo-0001077369,0,NUE
+wfo-0000357921,"Korthalsella taenioides (Juss.) Endl.",accepted,species,Santalaceae,wfo-0001074456,0,NUE
+wfo-1000082909,"Sabdariffa diversifolia (Jacq.) McLay & R.L.Barrett",accepted,species,Malvaceae,wfo-0000722500,0,NUE
+wfo-1000082896,"Sabdariffa cannabina (L.) M.M.Hanes & R.L.Barrett",accepted,species,Malvaceae,wfo-0000722400,0,NUE
